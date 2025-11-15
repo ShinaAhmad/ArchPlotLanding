@@ -66,7 +66,7 @@ export default function PricingSection() {
               </ul>
               
               <Button 
-                className="w-full"
+                className={`w-full ${plan.highlighted ? 'bg-[#2d5b2d] hover:bg-[#2d5b2d]/90 text-white' : ''}`}
                 variant={plan.highlighted ? "default" : "outline"}
                 data-testid={`button-plan-${index}`}
                 onClick={() => console.log(`${plan.name} plan selected`)}
