@@ -42,7 +42,7 @@ export default function SolutionGrid() {
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
             A New Way to Write
           </h2>
-          <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-lg md:text-xl max-w-3xl mx-auto text-[#fafbfc]">
             ARCHPLOT combines AI-powered writing tools, therapeutic frameworks, and a supportive community in one platform.
           </p>
         </div>
