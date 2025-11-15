@@ -7,7 +7,10 @@ export default function HeroSection() {
     <section className="relative min-h-screen flex items-end justify-center overflow-hidden">
       <div 
         className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: `url(${heroBackground})` }}
+        style={{ 
+          backgroundImage: `url(${heroBackground})`,
+          filter: 'saturate(1.4) hue-rotate(-5deg)'
+        }}
       >
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/50" />
       </div>
