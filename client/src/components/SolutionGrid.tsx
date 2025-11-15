@@ -39,8 +39,8 @@ export default function SolutionGrid() {
     <section className="py-24 bg-[#3d6b3d] relative overflow-hidden">
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
         <div 
-          className="w-[800px] h-[800px] rounded-full"
-          style={{ background: 'radial-gradient(circle, rgba(255,255,255,0.15) 0%, transparent 70%)' }}
+          className="w-[1200px] h-[1200px] rounded-full"
+          style={{ background: 'radial-gradient(circle, rgba(255,255,255,0.25) 0%, rgba(255,255,255,0.1) 40%, transparent 70%)' }}
         ></div>
       </div>
       <div className="max-w-7xl mx-auto px-6 relative z-10">
