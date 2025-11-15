@@ -35,7 +35,7 @@ export default function HowItWorksSection() {
           {steps.map((step, index) => (
             <Card key={index} className="p-6" data-testid={`card-step-${index}`}>
               <div className="mb-6 flex justify-center">
-                <div className="w-48 h-96 bg-muted rounded-lg overflow-hidden">
+                <div className="w-full max-w-md aspect-video bg-muted rounded-lg overflow-hidden">
                   <img 
                     src={step.image} 
                     alt={step.title}
