@@ -8,7 +8,7 @@ export default function TestimonialStatsSection() {
     >
       <div className="absolute inset-0 bg-gradient-to-r from-black/60 to-black/40"></div>
       <div className="max-w-7xl mx-auto px-6 relative z-10">
-        <div className="max-w-3xl ml-auto text-left">
+        <div className="max-w-3xl ml-auto text-left pl-[150px] pr-[150px]">
           <h2 className="text-3xl md:text-4xl font-bold mb-6 text-white">
             Find Your Voice.
           </h2>
