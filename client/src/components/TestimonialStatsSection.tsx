@@ -10,7 +10,7 @@ const stats = [
 
 export default function TestimonialStatsSection() {
   return (
-    <section className="py-24 bg-[#caded7]">
+    <section className="py-24 bg-[#8bada4]">
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div>
