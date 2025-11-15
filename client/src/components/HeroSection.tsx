@@ -1,8 +1,18 @@
 import { Button } from "@/components/ui/button";
 import { Star } from "lucide-react";
+import { useState, useEffect } from "react";
 import heroBackground from "@assets/generated_images/Hero_background_peaceful_writing_0f51b035.png";
 
 export default function HeroSection() {
+  const [isVisible, setIsVisible] = useState(false);
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setIsVisible(true);
+    }, 1000);
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
     <section className="relative min-h-screen flex items-start justify-start overflow-hidden">
       <div 
@@ -12,7 +22,11 @@ export default function HeroSection() {
           filter: 'saturate(1.4) hue-rotate(-5deg)'
         }}
       />
-      <div className="relative z-10 max-w-[717px] ml-[144px] mt-[180px] mb-[180px] opacity-0 animate-in fade-in duration-1000 delay-1000" style={{ animationFillMode: 'forwards' }}>
+      <div 
+        className={`relative z-10 max-w-[717px] ml-[144px] mt-[180px] mb-[180px] transition-opacity duration-1000 ${
+          isVisible ? 'opacity-100' : 'opacity-0'
+        }`}
+      >
         <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight pt-[8px] pb-[8px] mt-[10px] mb-[10px]">
           Your story is stuck inside you.<br />
           Let's write it out.
