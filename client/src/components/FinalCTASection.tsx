@@ -13,8 +13,7 @@ export default function FinalCTASection() {
         </p>
         
         <Button 
-          size="lg"
-          className="text-lg px-8 py-6"
+          className="px-6 py-3 mb-8 text-[14px] text-white bg-[#3D6B3D] border border-[#3D6B3D] hover:bg-[#2D5B2D] hover:border-[#2D5B2D]"
           data-testid="button-final-cta"
           onClick={() => console.log('Start Writing for Free Today clicked')}
         >
