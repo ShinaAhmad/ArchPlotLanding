@@ -23,7 +23,7 @@ export default function PainPointsSection() {
 
   return (
     <section className="py-16 bg-background flex items-center justify-center">
-      <div className="max-w-4xl mx-auto px-6 text-center">
+      <div className="max-w-4xl mx-auto px-6 text-center flex flex-col items-center justify-center">
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-12">
           The story is in you. But...
         </h2>
