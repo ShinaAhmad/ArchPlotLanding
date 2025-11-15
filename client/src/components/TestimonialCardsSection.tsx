@@ -44,7 +44,7 @@ export default function TestimonialCardsSection() {
         </div>
         
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
-          <Card className="p-8 bg-card h-full">
+          <Card className="p-8 h-full bg-[#dbeaed]">
             <h3 className="text-2xl font-bold mb-3">What a Month with ARCHPLOT Can Do</h3>
             <p className="text-muted-foreground mb-6">We surveyed 500 writers after 30 days</p>
             
