@@ -13,7 +13,7 @@ export default function HeroSection() {
         }}
       />
       <div className="relative z-10 max-w-[717px] ml-[144px] mt-[180px] mb-[180px]">
-        <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight pt-[10px] pb-[10px]">
+        <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight pt-[8px] pb-[8px]">
           Your story is stuck inside you.<br />
           Let's write it out.
         </h1>
