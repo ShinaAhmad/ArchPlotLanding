@@ -1,7 +1,13 @@
 import { useState, useEffect } from "react";
 
 const painPoints = [
-  "Journaling feels unstructured and you lose momentum."
+  "Self-doubt whispers, \"Who am I to write this?\"",
+  "Your inner critic says you're not good enough to write.",
+  "The thought of starting feels overwhelming.",
+  "Journaling feels unstructured and you lose momentum.",
+  "You feel isolated in your creative journey.",
+  "Perfectionism stops you before you even start.",
+  "You fear judgment from others."
 ];
 
 export default function PainPointsSection() {
