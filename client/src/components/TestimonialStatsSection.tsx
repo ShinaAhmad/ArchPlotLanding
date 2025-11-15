@@ -1,10 +1,10 @@
-import oceanDeskImage from "@assets/generated_images/Writer_laptop_with_writing_interface_ocean_17af6127.png";
+import parkImage from "@assets/generated_images/Writer_at_picnic_table_park_e21ad3e5.png";
 
 export default function TestimonialStatsSection() {
   return (
     <section 
       className="py-36 relative bg-cover bg-center"
-      style={{ backgroundImage: `url(${oceanDeskImage})` }}
+      style={{ backgroundImage: `url(${parkImage})` }}
     >
       <div className="absolute inset-0 bg-gradient-to-r from-black/60 to-black/40"></div>
       <div className="max-w-7xl mx-auto px-6 relative z-10">
