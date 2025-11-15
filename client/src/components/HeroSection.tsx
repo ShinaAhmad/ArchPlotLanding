@@ -6,7 +6,7 @@ export default function HeroSection() {
   return (
     <section className="relative min-h-screen flex items-start justify-start overflow-hidden">
       <div 
-        className="absolute inset-0 bg-cover bg-center"
+        className="absolute inset-0 bg-cover bg-center bg-fixed"
         style={{ 
           backgroundImage: `url(${heroBackground})`,
           filter: 'saturate(1.4) hue-rotate(-5deg)'
