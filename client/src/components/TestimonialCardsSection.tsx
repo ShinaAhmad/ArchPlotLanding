@@ -72,7 +72,7 @@ export default function TestimonialCardsSection() {
           
           <div className="space-y-6">
             {testimonials.map((testimonial, index) => (
-              <Card key={index} className="p-6" data-testid={`card-testimonial-${index}`}>
+              <Card key={index} className="p-6 bg-[#dbeaed]" data-testid={`card-testimonial-${index}`}>
                 <p className="text-muted-foreground mb-6 leading-relaxed">
                   "{testimonial.quote}"
                 </p>
