@@ -36,8 +36,14 @@ const features = [
 
 export default function SolutionGrid() {
   return (
-    <section className="py-24 bg-[#3d6b3d]">
-      <div className="max-w-7xl mx-auto px-6">
+    <section className="py-24 bg-[#3d6b3d] relative overflow-hidden">
+      <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+        <div 
+          className="w-[800px] h-[800px] rounded-full"
+          style={{ background: 'radial-gradient(circle, rgba(255,255,255,0.15) 0%, transparent 70%)' }}
+        ></div>
+      </div>
+      <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 text-white">
             A New Way to Write
