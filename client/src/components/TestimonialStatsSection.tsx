@@ -1,6 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { TrendingDown, TrendingUp } from "lucide-react";
-import oceanDeskImage from "@assets/generated_images/Writer_at_desk_ocean_view_a523b2e6.png";
+import oceanDeskImage from "@assets/generated_images/Writer_laptop_with_writing_interface_ocean_17af6127.png";
 
 const stats = [
   { label: "Writer's Block", value: "72%", type: "decrease", description: "report a significant decrease" },
