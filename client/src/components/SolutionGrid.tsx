@@ -39,7 +39,7 @@ export default function SolutionGrid() {
     <section className="py-24 bg-[#3d6b3d]">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 text-white">
             A New Way to Write
           </h2>
           <p className="text-lg md:text-xl max-w-3xl mx-auto text-[#fafbfc]">
