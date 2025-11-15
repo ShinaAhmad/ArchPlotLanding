@@ -1,0 +1,54 @@
+import { Card } from "@/components/ui/card";
+import writeInterface from "@assets/generated_images/Write_interface_mockup_410847b4.png";
+import structureInterface from "@assets/generated_images/Structure_interface_mockup_2fac3b98.png";
+import healInterface from "@assets/generated_images/Heal_insights_interface_mockup_fefbda17.png";
+
+const steps = [
+  {
+    title: "Write",
+    description: "Process daily thoughts and emotions with AI-guided expressive writing prompts.",
+    image: writeInterface
+  },
+  {
+    title: "Structure",
+    description: "Organize your ideas into a simple, three-act screenplay format.",
+    image: structureInterface
+  },
+  {
+    title: "Heal",
+    description: "Gain insights from your writing and track your emotional journey over time.",
+    image: healInterface
+  }
+];
+
+export default function HowItWorksSection() {
+  return (
+    <section className="py-24 bg-background">
+      <div className="max-w-7xl mx-auto px-6">
+        <div className="text-center mb-16">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
+            ARCHPLOT Makes It Possible
+          </h2>
+        </div>
+        
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {steps.map((step, index) => (
+            <Card key={index} className="p-6" data-testid={`card-step-${index}`}>
+              <div className="mb-6 flex justify-center">
+                <div className="w-48 h-96 bg-muted rounded-lg overflow-hidden">
+                  <img 
+                    src={step.image} 
+                    alt={step.title}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+              </div>
+              <h3 className="text-2xl font-bold mb-3 text-center">{step.title}</h3>
+              <p className="text-muted-foreground text-center">{step.description}</p>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

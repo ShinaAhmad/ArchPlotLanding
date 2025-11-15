@@ -1,0 +1,81 @@
+import { Card } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Check } from "lucide-react";
+
+const plans = [
+  {
+    name: "Starter",
+    price: "$0",
+    period: "",
+    features: [
+      "3 AI Prompts/Week",
+      "1 Project",
+      "Read-Only Community Access"
+    ],
+    cta: "Start for Free",
+    highlighted: false
+  },
+  {
+    name: "Creator",
+    price: "$12",
+    period: "/month",
+    note: "or $99/year - Save 30%",
+    features: [
+      "Unlimited AI Prompts",
+      "Unlimited Projects",
+      "Full Community Access",
+      "Advanced Emotional Insights"
+    ],
+    cta: "Start My 7-Day Free Trial",
+    highlighted: true
+  }
+];
+
+export default function PricingSection() {
+  return (
+    <section className="py-24 bg-accent/5">
+      <div className="max-w-5xl mx-auto px-6">
+        <div className="text-center mb-16">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
+            Start Your Healing Journey Today. For Free.
+          </h2>
+        </div>
+        
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {plans.map((plan, index) => (
+            <Card 
+              key={index} 
+              className={`p-8 ${plan.highlighted ? 'border-primary border-2' : ''}`}
+              data-testid={`card-plan-${index}`}
+            >
+              <h3 className="text-2xl font-bold mb-2">{plan.name}</h3>
+              <div className="mb-6">
+                <span className="text-4xl font-bold">{plan.price}</span>
+                {plan.period && <span className="text-muted-foreground">{plan.period}</span>}
+                {plan.note && <p className="text-sm text-muted-foreground mt-1">{plan.note}</p>}
+              </div>
+              
+              <ul className="space-y-3 mb-8">
+                {plan.features.map((feature, fIndex) => (
+                  <li key={fIndex} className="flex items-start gap-2">
+                    <Check className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
+                    <span>{feature}</span>
+                  </li>
+                ))}
+              </ul>
+              
+              <Button 
+                className="w-full"
+                variant={plan.highlighted ? "default" : "outline"}
+                data-testid={`button-plan-${index}`}
+                onClick={() => console.log(`${plan.name} plan selected`)}
+              >
+                {plan.cta}
+              </Button>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

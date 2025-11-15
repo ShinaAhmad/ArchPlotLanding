@@ -1,0 +1,73 @@
+import { Card } from "@/components/ui/card";
+import { Sparkles, Lock, TrendingUp, Heart, LineChart, CheckCircle } from "lucide-react";
+
+const features = [
+  {
+    icon: Sparkles,
+    title: "Find Your Narrative Thread",
+    description: "ARCHPLOT helps you see how your life experiences form a cohesive story."
+  },
+  {
+    icon: Lock,
+    title: "A Safe, Private Space",
+    description: "Your writing is encrypted and private by default. Share only when you're ready."
+  },
+  {
+    icon: TrendingUp,
+    title: "Build Creative Confidence",
+    description: "Overcome blocks and develop a consistent writing practice."
+  },
+  {
+    icon: Heart,
+    title: "Write Without Judgment",
+    description: "Our AI guides you with encouragement, not criticism."
+  },
+  {
+    icon: LineChart,
+    title: "Uncover Emotional Insights",
+    description: "Receive in-depth reports on the emotional arcs of your stories."
+  },
+  {
+    icon: CheckCircle,
+    title: "Finish Your Screenplay",
+    description: "Use our structured framework to go from idea to finished draft."
+  }
+];
+
+export default function SolutionGrid() {
+  return (
+    <section className="py-24 bg-accent/5">
+      <div className="max-w-7xl mx-auto px-6">
+        <div className="text-center mb-16">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
+            A New Way to Write
+          </h2>
+          <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
+            ARCHPLOT combines AI-powered writing tools, therapeutic frameworks, and a supportive community in one platform.
+          </p>
+        </div>
+        
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {features.map((feature, index) => {
+            const Icon = feature.icon;
+            return (
+              <Card 
+                key={index} 
+                className="p-6 hover-elevate"
+                data-testid={`card-feature-${index}`}
+              >
+                <div className="mb-4">
+                  <div className="w-12 h-12 rounded-md bg-accent/20 flex items-center justify-center">
+                    <Icon className="w-6 h-6 text-accent" />
+                  </div>
+                </div>
+                <h3 className="text-xl font-semibold mb-2">{feature.title}</h3>
+                <p className="text-muted-foreground">{feature.description}</p>
+              </Card>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+}

@@ -1,0 +1,44 @@
+import { Button } from "@/components/ui/button";
+import { Star } from "lucide-react";
+import heroBackground from "@assets/generated_images/Hero_background_peaceful_writing_0f51b035.png";
+
+export default function HeroSection() {
+  return (
+    <section className="relative min-h-[600px] md:min-h-[700px] flex items-center justify-center overflow-hidden">
+      <div 
+        className="absolute inset-0 bg-cover bg-center"
+        style={{ backgroundImage: `url(${heroBackground})` }}
+      >
+        <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/50" />
+      </div>
+      
+      <div className="relative z-10 max-w-4xl mx-auto px-6 py-20 md:py-32 text-center">
+        <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+          Your story is stuck inside you. Let's write it out.
+        </h1>
+        
+        <p className="text-lg md:text-xl text-white/90 mb-8 max-w-3xl mx-auto leading-relaxed">
+          ARCHPLOT is the AI-powered writing partner that combines the therapeutic power of expressive writing with the creative structure of screenwriting. Write, heal, and finally finish the story only you can tell.
+        </p>
+        
+        <Button 
+          size="lg" 
+          className="text-lg px-8 py-6 mb-8"
+          data-testid="button-hero-cta"
+          onClick={() => console.log('Start Writing clicked')}
+        >
+          Start Writing for Free
+        </Button>
+        
+        <div className="flex items-center justify-center gap-3 text-white">
+          <div className="flex">
+            {[1, 2, 3, 4, 5].map((i) => (
+              <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />
+            ))}
+          </div>
+          <span className="text-sm md:text-base">4.9 · Trusted by 1,000+ writers</span>
+        </div>
+      </div>
+    </section>
+  );
+}
