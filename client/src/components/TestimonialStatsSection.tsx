@@ -1,5 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { TrendingDown, TrendingUp } from "lucide-react";
+import oceanDeskImage from "@assets/generated_images/Writer_at_desk_ocean_view_a523b2e6.png";
 
 const stats = [
   { label: "Writer's Block", value: "72%", type: "decrease", description: "report a significant decrease" },
@@ -10,10 +11,14 @@ const stats = [
 
 export default function TestimonialStatsSection() {
   return (
-    <section className="py-24 bg-[#8bada4]">
-      <div className="max-w-7xl mx-auto px-6">
+    <section 
+      className="py-24 relative bg-cover bg-center"
+      style={{ backgroundImage: `url(${oceanDeskImage})` }}
+    >
+      <div className="absolute inset-0 bg-gradient-to-r from-black/60 to-black/40"></div>
+      <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <Card className="p-8">
+          <Card className="p-8 backdrop-blur-sm bg-card/95">
             <h3 className="text-2xl font-bold mb-3">What a Month with ARCHPLOT Can Do</h3>
             <p className="text-muted-foreground mb-6">We surveyed 500 writers after 30 days</p>
             
@@ -40,13 +45,13 @@ export default function TestimonialStatsSection() {
           </Card>
           
           <div>
-            <h2 className="text-3xl md:text-4xl font-bold mb-6">
+            <h2 className="text-3xl md:text-4xl font-bold mb-6 text-white">
               Find Your Voice.
             </h2>
-            <blockquote className="text-lg md:text-xl mb-6 leading-relaxed text-[#010812]">
+            <blockquote className="text-lg md:text-xl mb-6 leading-relaxed text-white/90">
               "I hadn't written a single word in two years. The self-doubt was crippling. On my first day with ARCHPLOT, I wrote three scenes. It felt like magic. I finally feel like a writer again."
             </blockquote>
-            <p className="text-sm text-muted-foreground">— Sarah K, Premium Subscriber</p>
+            <p className="text-sm text-white/70">— Sarah K, Premium Subscriber</p>
           </div>
         </div>
       </div>
