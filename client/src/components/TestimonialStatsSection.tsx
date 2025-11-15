@@ -46,7 +46,7 @@ export default function TestimonialStatsSection() {
             </Card>
           </div>
           
-          <div>
+          <div className="pl-[120px] pr-[120px]">
             <h2 className="text-3xl md:text-4xl font-bold mb-6 text-white">
               Find Your Voice.
             </h2>
