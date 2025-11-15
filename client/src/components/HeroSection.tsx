@@ -23,7 +23,7 @@ export default function HeroSection() {
         
         <Button 
           size="lg" 
-          className="text-lg px-8 py-6 mb-8"
+          className="px-8 py-6 mb-8 text-[16px] bg-[#71633d]"
           data-testid="button-hero-cta"
           onClick={() => console.log('Start Writing clicked')}
         >
