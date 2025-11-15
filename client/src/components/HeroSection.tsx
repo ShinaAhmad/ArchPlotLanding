@@ -18,7 +18,7 @@ export default function HeroSection() {
           Let's write it out.
         </h1>
         
-        <p className="md:text-xl mb-8 max-w-3xl text-[18px] pt-[20px] pb-[20px] text-[#080808] font-bold">
+        <p className="md:text-xl mb-8 max-w-3xl text-[18px] text-[#080808] font-bold pt-[15px] pb-[15px]">
           ARCHPLOT is the AI-powered writing partner that combines the therapeutic power of expressive writing with the creative structure of screenwriting. Write, heal, and finally finish the story only you can tell.
         </p>
         
