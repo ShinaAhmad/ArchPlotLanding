@@ -7,7 +7,6 @@ export default function FinalCTASection() {
       className="py-24 relative bg-cover bg-center"
       style={{ backgroundImage: `url(${ctaBackground})` }}
     >
-      <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/40 to-black/50" />
       <div className="max-w-4xl mx-auto px-6 text-center relative z-10">
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 text-white">
           Your story is waiting. Don't let it stay untold.
