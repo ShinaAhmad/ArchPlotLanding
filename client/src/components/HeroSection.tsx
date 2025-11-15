@@ -22,7 +22,7 @@ export default function HeroSection() {
         </p>
         
         <Button 
-          className="px-6 py-3 mb-8 text-[14px] bg-[#3D6B3D] border border-[#3D6B3D] hover:bg-[#2D5B2D] hover:border-[#2D5B2D]"
+          className="px-6 py-3 mb-8 text-[14px] text-white bg-[#3D6B3D] border border-[#3D6B3D] hover:bg-[#2D5B2D] hover:border-[#2D5B2D]"
           data-testid="button-hero-cta"
           onClick={() => console.log('Start Writing clicked')}
         >
