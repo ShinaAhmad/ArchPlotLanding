@@ -28,14 +28,12 @@ export default function PainPointsSection() {
           The story is in you. But...
         </h2>
         
-        <div className="min-h-[120px] flex items-center justify-center mb-12">
-          <p 
-            className="md:text-2xl text-muted-foreground transition-opacity duration-500 italic text-[32px]"
-            data-testid="text-pain-point"
-          >
-            {painPoints[currentIndex]}
-          </p>
-        </div>
+        <p 
+          className="md:text-2xl text-muted-foreground transition-opacity duration-500 italic text-[32px]"
+          data-testid="text-pain-point"
+        >
+          {painPoints[currentIndex]}
+        </p>
       </div>
     </section>
   );
