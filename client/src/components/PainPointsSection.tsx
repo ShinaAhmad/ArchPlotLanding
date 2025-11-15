@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 
 const painPoints = [
   "You stare at a blank page, paralyzed by the blinking cursor.",
-  "Self-doubt whispers, \"Who am I to write this?\"",
+  "Your inner critic says you're not good enough to write.",
   "The thought of starting feels overwhelming.",
   "Journaling feels unstructured and you lose momentum.",
   "You feel isolated in your creative journey.",
@@ -30,7 +30,7 @@ export default function PainPointsSection() {
         
         <div className="min-h-[120px] flex items-center justify-center">
           <p 
-            className="text-xl md:text-2xl text-muted-foreground transition-opacity duration-500 italic"
+            className="md:text-2xl text-muted-foreground transition-opacity duration-500 italic text-[32px]"
             data-testid="text-pain-point"
           >
             {painPoints[currentIndex]}
