@@ -90,8 +90,8 @@ export default function TestimonialCardsSection() {
                       <div className={`w-16 h-16 rounded-full bg-gradient-to-br ${stat.color} flex items-center justify-center mb-3 shadow-lg`}>
                         <Icon className="w-8 h-8 text-white" />
                       </div>
-                      <div className="text-4xl font-bold text-foreground mb-1">{stat.value}</div>
                       <div className="text-sm font-semibold text-foreground mb-1">{stat.label}</div>
+                      <div className="text-4xl font-bold text-foreground mb-1">{stat.value}</div>
                       <div className="text-xs text-muted-foreground">{stat.description}</div>
                     </div>
                   );
