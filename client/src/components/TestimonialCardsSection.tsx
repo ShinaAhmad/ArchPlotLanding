@@ -44,13 +44,13 @@ export default function TestimonialCardsSection() {
         </div>
         
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
-          <Card className="p-8 h-full bg-[#dbeaed] text-center">
+          <Card className="p-8 h-full bg-[#dbeaed]">
             <h3 className="text-2xl font-bold mb-3">What a Month with ARCHPLOT Can Do</h3>
             <p className="text-muted-foreground mb-6">We surveyed 500 writers after 30 days</p>
             
-            <div className="space-y-4 flex flex-col items-center">
+            <div className="space-y-4">
               {stats.map((stat, index) => (
-                <div key={index} className="flex items-start gap-3 max-w-md" data-testid={`stat-${index}`}>
+                <div key={index} className="flex items-start gap-3" data-testid={`stat-${index}`}>
                   <div className="mt-1">
                     {stat.type === 'decrease' ? (
                       <TrendingDown className="w-5 h-5 text-accent" />
@@ -58,7 +58,7 @@ export default function TestimonialCardsSection() {
                       <TrendingUp className="w-5 h-5 text-accent" />
                     )}
                   </div>
-                  <div className="flex-1 text-left">
+                  <div className="flex-1">
                     <div className="flex items-baseline gap-2">
                       <span className="font-semibold">{stat.label}</span>
                       <span className="text-2xl font-bold text-accent">{stat.value}</span>
