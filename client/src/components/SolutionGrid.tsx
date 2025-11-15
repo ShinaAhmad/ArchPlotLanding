@@ -36,7 +36,7 @@ const features = [
 
 export default function SolutionGrid() {
   return (
-    <section className="py-24 bg-[#3d6b3d] relative overflow-hidden">
+    <section className="py-24 relative overflow-hidden bg-[#8bada4]">
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
         <div 
           className="w-[1200px] h-[1200px] rounded-full"
