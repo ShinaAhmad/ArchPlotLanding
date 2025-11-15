@@ -30,7 +30,7 @@ export default function PainPointsSection() {
         
         <div className="min-h-[120px] flex items-center justify-center">
           <p 
-            className="text-xl md:text-2xl text-muted-foreground transition-opacity duration-500"
+            className="text-xl md:text-2xl text-muted-foreground transition-opacity duration-500 italic"
             data-testid="text-pain-point"
           >
             {painPoints[currentIndex]}
