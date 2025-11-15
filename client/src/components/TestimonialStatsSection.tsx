@@ -18,7 +18,7 @@ export default function TestimonialStatsSection() {
       <div className="absolute inset-0 bg-gradient-to-r from-black/60 to-black/40"></div>
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <div className="flex justify-center lg:justify-end">
+          <div className="flex justify-center lg:justify-end ml-[100px] mr-[100px]">
             <Card className="p-8 backdrop-blur-sm bg-[#f7f5f326] max-w-sm w-full">
               <h3 className="text-2xl font-bold mb-3 text-white">What a Month with ARCHPLOT Can Do</h3>
               <p className="text-white/80 mb-6">We surveyed 500 writers after 30 days</p>
