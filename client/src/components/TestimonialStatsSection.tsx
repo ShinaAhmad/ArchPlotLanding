@@ -12,7 +12,7 @@ const stats = [
 export default function TestimonialStatsSection() {
   return (
     <section 
-      className="py-24 relative bg-cover bg-center"
+      className="py-36 relative bg-cover bg-center"
       style={{ backgroundImage: `url(${oceanDeskImage})` }}
     >
       <div className="absolute inset-0 bg-gradient-to-r from-black/60 to-black/40"></div>
