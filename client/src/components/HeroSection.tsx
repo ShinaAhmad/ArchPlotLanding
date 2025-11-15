@@ -15,7 +15,7 @@ export default function HeroSection() {
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/50" />
       </div>
       <div className="relative z-10 max-w-4xl mx-auto px-6 pb-16 md:pb-20 text-center">
-        <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-20 md:mb-32 -mt-[52px] md:-mt-[68px] leading-tight">
+        <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-20 md:mb-32 -mt-[52px] md:-mt-[68px] leading-tight pt-[40px] pb-[40px]">
           Your story is stuck inside you.<br />
           Let's write it out.
         </h1>
