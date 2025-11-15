@@ -12,7 +12,7 @@ export default function HeroSection() {
           filter: 'saturate(1.4) hue-rotate(-5deg)'
         }}
       />
-      <div className="relative z-10 max-w-[717px] ml-[144px] mt-[180px] mb-[180px]">
+      <div className="relative z-10 max-w-[717px] ml-[144px] mt-[180px] mb-[180px] opacity-0 animate-in fade-in duration-1000 delay-1000" style={{ animationFillMode: 'forwards' }}>
         <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight pt-[8px] pb-[8px] mt-[10px] mb-[10px]">
           Your story is stuck inside you.<br />
           Let's write it out.
