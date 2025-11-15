@@ -33,8 +33,9 @@ const plans = [
 
 export default function PricingSection() {
   return (
-    <section className="py-24 bg-[#8bada4]">
-      <div className="max-w-5xl mx-auto px-6">
+    <section className="py-24 bg-[#8bada4] relative overflow-hidden">
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-white/20 rounded-full blur-3xl"></div>
+      <div className="max-w-5xl mx-auto px-6 relative z-10">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 pl-[50px] pr-[50px] text-[#fcfdff]">
             Start Your Healing Journey Today. For Free.
