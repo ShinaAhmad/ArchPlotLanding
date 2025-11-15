@@ -17,7 +17,7 @@ export default function TestimonialStatsSection() {
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
               Find Your Voice.
             </h2>
-            <blockquote className="text-lg md:text-xl text-muted-foreground mb-6 leading-relaxed">
+            <blockquote className="text-lg md:text-xl mb-6 leading-relaxed text-[#010812]">
               "I hadn't written a single word in two years. The self-doubt was crippling. On my first day with ARCHPLOT, I wrote three scenes. It felt like magic. I finally feel like a writer again."
             </blockquote>
             <p className="text-sm text-muted-foreground">— Sarah K, Premium Subscriber</p>
