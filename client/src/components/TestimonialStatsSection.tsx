@@ -19,8 +19,8 @@ export default function TestimonialStatsSection() {
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <Card className="p-8 backdrop-blur-sm bg-[#f7f5f326]">
-            <h3 className="text-2xl font-bold mb-3">What a Month with ARCHPLOT Can Do</h3>
-            <p className="text-muted-foreground mb-6">We surveyed 500 writers after 30 days</p>
+            <h3 className="text-2xl font-bold mb-3 text-white">What a Month with ARCHPLOT Can Do</h3>
+            <p className="text-white/80 mb-6">We surveyed 500 writers after 30 days</p>
             
             <div className="space-y-4">
               {stats.map((stat, index) => (
@@ -34,10 +34,10 @@ export default function TestimonialStatsSection() {
                   </div>
                   <div className="flex-1">
                     <div className="flex items-baseline gap-2">
-                      <span className="font-semibold">{stat.label}</span>
+                      <span className="font-semibold text-white">{stat.label}</span>
                       <span className="text-2xl font-bold text-accent">{stat.value}</span>
                     </div>
-                    <p className="text-sm text-muted-foreground">{stat.description}</p>
+                    <p className="text-sm text-white/70">{stat.description}</p>
                   </div>
                 </div>
               ))}
