@@ -4,7 +4,7 @@ import ctaBackground from "@assets/generated_images/Peaceful_therapeutic_writing
 export default function FinalCTASection() {
   return (
     <section 
-      className="py-24 relative bg-cover bg-center bg-fixed"
+      className="py-36 relative bg-cover bg-center bg-fixed"
       style={{ backgroundImage: `url(${ctaBackground})` }}
     >
       <div className="max-w-4xl mx-auto px-6 text-center relative z-10">
