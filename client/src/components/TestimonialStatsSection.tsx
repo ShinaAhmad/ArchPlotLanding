@@ -13,16 +13,6 @@ export default function TestimonialStatsSection() {
     <section className="py-24 bg-[#8bada4]">
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <div>
-            <h2 className="text-3xl md:text-4xl font-bold mb-6">
-              Find Your Voice.
-            </h2>
-            <blockquote className="text-lg md:text-xl mb-6 leading-relaxed text-[#010812]">
-              "I hadn't written a single word in two years. The self-doubt was crippling. On my first day with ARCHPLOT, I wrote three scenes. It felt like magic. I finally feel like a writer again."
-            </blockquote>
-            <p className="text-sm text-muted-foreground">— Sarah K, Premium Subscriber</p>
-          </div>
-          
           <Card className="p-8">
             <h3 className="text-2xl font-bold mb-3">What a Month with ARCHPLOT Can Do</h3>
             <p className="text-muted-foreground mb-6">We surveyed 500 writers after 30 days</p>
@@ -48,6 +38,16 @@ export default function TestimonialStatsSection() {
               ))}
             </div>
           </Card>
+          
+          <div>
+            <h2 className="text-3xl md:text-4xl font-bold mb-6">
+              Find Your Voice.
+            </h2>
+            <blockquote className="text-lg md:text-xl mb-6 leading-relaxed text-[#010812]">
+              "I hadn't written a single word in two years. The self-doubt was crippling. On my first day with ARCHPLOT, I wrote three scenes. It felt like magic. I finally feel like a writer again."
+            </blockquote>
+            <p className="text-sm text-muted-foreground">— Sarah K, Premium Subscriber</p>
+          </div>
         </div>
       </div>
     </section>
