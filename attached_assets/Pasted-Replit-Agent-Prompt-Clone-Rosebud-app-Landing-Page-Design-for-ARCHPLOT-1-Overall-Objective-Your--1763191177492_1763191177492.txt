@@ -1,0 +1,440 @@
+Replit Agent Prompt: Clone Rosebud.app Landing Page Design for ARCHPLOT
+
+1. Overall Objective
+
+Your primary goal is to create a single, responsive HTML landing page for a new product called ARCHPLOT. The design, layout, structure, and overall aesthetic should be a direct clone of the landing page found at https://www.rosebud.app. However, all content (text, headlines, section themes ) must be replaced with the ARCHPLOT-specific content provided below. The final output should be a single index.html file with embedded or linked CSS and JS.
+
+2. Reference for Cloning
+
+•
+Website to Clone: https://www.rosebud.app
+
+•
+Focus: Replicate the visual structure, component layout, color palette, typography, spacing, and responsive behavior as closely as possible.
+
+•
+Exclusion: Do NOT use any of the text content from the Rosebud website. Use the content provided in Section 5 of this prompt.
+
+3. Technology Stack
+
+•
+HTML5: For the core structure.
+
+•
+Tailwind CSS: For all styling. This is preferred for easily replicating the utility-first design of modern landing pages.
+
+•
+JavaScript: For any interactive elements (e.g., FAQ accordion, mobile menu ), but keep it minimal.
+
+•
+Deployment: The final code should be self-contained and ready to run in a standard Replit environment.
+
+4. Visual & Design System (Based on Rosebud)
+
+•
+Color Palette:
+
+•
+Background: A soft, off-white or very light cream. (e.g., #FCFBF8)
+
+•
+Primary Text: A dark, near-black charcoal. (e.g., #1F2937)
+
+•
+Primary Accent (Calm Green/Teal): Used for backgrounds of key sections and UI elements. (e.g., #7BA89A)
+
+•
+Secondary Accent (CTA Button): A vibrant, hopeful magenta/pink. (e.g., #D946EF on Rosebud, adapt to a warm, inviting color for ARCHPLOT like a soft purple #B8A8D4 or a warm gold #D4A574).
+
+•
+Subtle UI Elements: Light grays for borders, dividers, and background fills.
+
+
+
+•
+Typography:
+
+•
+Font Family: Use a clean, modern, and highly readable sans-serif font available via Google Fonts. Inter or Manrope are excellent choices that closely match the reference.
+
+•
+Headlines: Large, bold, and impactful. Pay close attention to the font size and weight in the hero section.
+
+•
+Body Text: Optimized for readability with generous line height and spacing.
+
+
+
+•
+Layout & Spacing:
+
+•
+Container: Use a centered main container with a maximum width (e.g., max-w-7xl).
+
+•
+Spacing: Replicate the generous use of vertical space (padding and margin) between sections. This is critical for the calm, uncluttered feel.
+
+•
+Grid: Use a responsive grid system for feature lists and testimonial sections.
+
+
+
+5. Section-by-Section Content Mapping
+
+Use the following content to populate the cloned structure. Each section below corresponds to a section on the rosebud.app landing page.
+
+
+
+
+Section 1: Hero Section
+
+•
+Visual: The background should be a high-quality, calming image of a person writing peacefully in a natural setting (e.g., a field, by a lake). The image should have a soft, slightly desaturated tone.
+
+•
+Headline: Your story is stuck inside you. Let’s write it out.
+
+•
+Sub-headline: ARCHPLOT is the AI-powered writing partner that combines the therapeutic power of expressive writing with the creative structure of screenwriting. Write, heal, and finally finish the story only you can tell.
+
+•
+App Store Buttons: Replace the App Store/Google Play buttons with a single, primary CTA button.
+
+•
+Primary CTA Button:
+
+•
+Text: Start Writing for Free
+
+•
+Style: Use the secondary accent color.
+
+
+
+•
+Social Proof Under CTA: Replicate the star rating and "Trusted by..." text.
+
+•
+Text: ★★★★★ 4.9 · Trusted by 1,000+ writers
+
+
+
+
+
+
+Section 2: Social Proof Bar
+
+•
+Visual: A simple, understated horizontal bar with logos.
+
+•
+Headline: A new approach to writing, recommended by therapists and loved by writers.
+
+•
+Logos: Use placeholder logos for Psychology Today, `Writer
+
+
+
+
+Section 3: The Problem Section (Clones Rosebud's "Life can be hard" section)
+
+•
+Visual: Replicate the scrolling/fading text effect that lists various pain points.
+
+•
+Headline: The story is in you. But...
+
+•
+Pain Points (to be used in the scrolling list):
+
+•
+You stare at a blank page, paralyzed by the blinking cursor.
+
+•
+Self-doubt whispers, "Who am I to write this?"
+
+•
+The thought of starting feels overwhelming.
+
+•
+Journaling feels unstructured and you lose momentum.
+
+•
+You feel isolated in your creative journey.
+
+•
+Perfectionism stops you before you even start.
+
+•
+You fear judgment from others.
+
+
+
+
+
+
+Section 4: The Solution Section (Clones Rosebud's "Your companion for holistic personal growth" section)
+
+•
+Visual: Replicate the grid layout with icons and short descriptions.
+
+•
+Headline: A New Way to Write
+
+•
+Sub-headline: ARCHPLOT combines AI-powered writing tools, therapeutic frameworks, and a supportive community in one platform.
+
+•
+Grid Items:
+
+•
+Item 1: Connect the dots → Find Your Narrative Thread (ARCHPLOT helps you see how your life experiences form a cohesive story.)
+
+•
+Item 2: Private and secure → A Safe, Private Space (Your writing is encrypted and private by default. Share only when you're ready.)
+
+•
+Item 3: Build resilience → Build Creative Confidence (Overcome blocks and develop a consistent writing practice.)
+
+•
+Item 4: Speak freely → Write Without Judgment (Our AI guides you with encouragement, not criticism.)
+
+•
+Item 5: Uncover your patterns → Uncover Emotional Insights (Receive in-depth reports on the emotional arcs of your stories.)
+
+•
+Item 6: Reach your goals → Finish Your Screenplay (Use our structured framework to go from idea to finished draft.)
+
+
+
+
+
+
+Section 5: How It Works Section (Clones Rosebud's "Rosebud makes it manageable" section)
+
+•
+Visual: Replicate the three-step process with accompanying phone/app screenshots. Replace the app screenshots with mockups of the ARCHPLOT interface.
+
+•
+Headline: ARCHPLOT Makes It Possible
+
+•
+Step 1:
+
+•
+Title: Write
+
+•
+Description: Process daily thoughts and emotions with AI-guided expressive writing prompts.
+
+
+
+•
+Step 2:
+
+•
+Title: Structure
+
+•
+Description: Organize your ideas into a simple, three-act screenplay format.
+
+
+
+•
+Step 3:
+
+•
+Title: Heal
+
+•
+Description: Gain insights from your writing and track your emotional journey over time.
+
+
+
+
+
+
+Section 6: Testimonial & Statistics (Clones Rosebud's "Live with clarity" & "What a Week..." sections)
+
+•
+Visual: Combine these two sections into one, with a powerful testimonial on the left and the statistics on the right.
+
+•
+Testimonial Headline: Find Your Voice.
+
+•
+Testimonial Text: "I hadn’t written a single word in two years. The self-doubt was crippling. On my first day with ARCHPLOT, I wrote three scenes. It felt like magic. I finally feel like a writer again."
+
+•
+Testimonial Author: — Sarah K, Premium Subscriber
+
+•
+Statistics Headline: What a Month with ARCHPLOT Can Do
+
+•
+Sub-headline: We surveyed 500 writers after 30 days
+
+•
+Statistics (replace Rosebud's stats with these):
+
+•
+Writer's Block: 72% report a significant decrease
+
+•
+Creative Confidence: 68% report an increase
+
+•
+Anxiety: 61% report a decrease
+
+•
+Project Completion: 55% completed a full act of their screenplay
+
+
+
+
+
+
+Section 7: Final Testimonials (Clones Rosebud's "Real stories, real results" section)
+
+•
+Visual: Replicate the scrolling card-based testimonial section.
+
+•
+Headline: Real Stories, Real Transformation
+
+•
+Sub-headline: See what writers like you have experienced on their journey with ARCHPLOT
+
+•
+Testimonial 1: "Therapy helped me talk about my trauma, but ARCHPLOT helped me transform it. Turning my experience into a screenplay gave me a sense of power and purpose I never thought I’d feel again." — David L.
+
+•
+Testimonial 2: "The community is everything. Sharing my story with people who actually *get it*—without judgment—has been the most healing part of this entire process." — Maria R.
+
+•
+Testimonial 3: "I never thought I'd finish a screenplay. ARCHPLOT's structure made it possible. I'm so proud of what I created." — Alex J.
+
+
+
+
+Section 8: Pricing Section
+
+•
+Visual: Replicate the simple, clear pricing table.
+
+•
+Headline: Start Your Healing Journey Today. For Free.
+
+•
+Plan 1 (Free):
+
+•
+Name: Starter
+
+•
+Price: $0
+
+•
+Features: 3 AI Prompts/Week, 1 Project, Read-Only Community Access
+
+•
+CTA: Start for Free
+
+
+
+•
+Plan 2 (Paid):
+
+•
+Name: Creator
+
+•
+Price: $12/month (with a smaller note: or $99/year - Save 30%)
+
+•
+Features: Unlimited AI Prompts, Unlimited Projects, Full Community Access, Advanced Emotional Insights
+
+•
+CTA: Start My 7-Day Free Trial
+
+
+
+
+
+
+Section 9: FAQ Section
+
+•
+Visual: Replicate the accordion-style FAQ.
+
+•
+Headline: Your Questions, Answered with Care.
+
+•
+Questions:
+
+1.
+What if I’m not a ‘real’ writer?
+
+2.
+Is this therapy?
+
+3.
+Is my writing private and secure?
+
+4.
+What if my story is too dark or I get triggered?
+
+5.
+How is this different from just journaling?
+
+
+
+
+
+
+Section 10: Final CTA Section
+
+•
+Visual: Replicate the final, full-width call-to-action section.
+
+•
+Headline: Your story is waiting. Don’t let it stay untold.
+
+•
+Sub-headline: Join thousands of writers who are finding their voice, healing their past, and creating work that matters.
+
+•
+CTA Button: Start Writing for Free Today
+
+
+
+
+Section 11: Footer
+
+•
+Visual: Replicate the footer layout with multiple columns.
+
+•
+Columns: Product, Company, Community, Legal
+
+•
+Links: About Us, Blog, Contact, Pricing, Privacy Policy, Terms of Service
+
+•
+Social Icons: Placeholder links for Instagram, Twitter/X, and a Facebook Group.
+
+6. Final Instructions
+
+•
+Responsiveness is key. Ensure the cloned design is fully responsive and looks great on mobile, tablet, and desktop screens, just like the original rosebud.app.
+
+•
+Pay attention to detail. The goal is to match the feeling of the Rosebud site—calm, professional, hopeful, and clean. This comes from getting the spacing, font sizes, and colors right.
+
+•
+Use placeholder images where necessary, especially for the hero background and app mockups. The prompt specifies the type of image to use.
+
+•
+Deliver a single index.html file that is well-structured and easy to read. You can use a <style> tag for the CSS if that is easier than linking an external file.
+
