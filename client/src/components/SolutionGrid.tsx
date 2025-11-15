@@ -56,7 +56,7 @@ export default function SolutionGrid() {
                 className="p-6 hover-elevate"
                 data-testid={`card-feature-${index}`}
               >
-                <div className="mb-4">
+                <div className="mb-4 flex justify-center">
                   <div className="w-12 h-12 rounded-md bg-accent/20 flex items-center justify-center">
                     <Icon className="w-6 h-6 text-accent" />
                   </div>
