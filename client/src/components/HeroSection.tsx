@@ -4,7 +4,7 @@ import heroBackground from "@assets/generated_images/Hero_background_peaceful_wr
 
 export default function HeroSection() {
   return (
-    <section className="relative min-h-screen flex items-end justify-center overflow-hidden">
+    <section className="relative min-h-screen flex items-start justify-start overflow-hidden">
       <div 
         className="absolute inset-0 bg-cover bg-center"
         style={{ 
@@ -12,13 +12,13 @@ export default function HeroSection() {
           filter: 'saturate(1.4) hue-rotate(-5deg)'
         }}
       />
-      <div className="relative z-10 max-w-4xl mx-auto px-6 pb-16 md:pb-20 text-center">
-        <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white md:mb-32 md:-mt-[68px] leading-tight pt-[40px] pb-[40px] mt-[0px] mb-[0px]">
+      <div className="relative z-10 max-w-4xl mt-[144px] ml-[144px]">
+        <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
           Your story is stuck inside you.<br />
           Let's write it out.
         </h1>
         
-        <p className="md:text-xl text-white/90 mb-8 max-w-3xl mx-auto text-[18px] pl-[58px] pr-[58px]">
+        <p className="md:text-xl text-white/90 mb-8 max-w-3xl text-[18px]">
           ARCHPLOT is the AI-powered writing partner that combines the therapeutic power of expressive writing with the creative structure of screenwriting. Write, heal, and finally finish the story only you can tell.
         </p>
         
@@ -30,7 +30,7 @@ export default function HeroSection() {
           Start Writing for Free
         </Button>
         
-        <div className="flex items-center justify-center gap-3 text-white">
+        <div className="flex items-center gap-3 text-white">
           <div className="flex">
             {[1, 2, 3, 4, 5].map((i) => (
               <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />
