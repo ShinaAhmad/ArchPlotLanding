@@ -3,9 +3,8 @@ import { useState, useEffect } from "react";
 const painPoints = [
   "Self-doubt whispers, \"Who am I to write this?\"",
   "Your inner critic says you're not good enough to write.",
-  "The thought of starting feels overwhelming.",
-  "Journaling feels unstructured and you lose momentum.",
   "You feel isolated in your creative journey.",
+  "Journaling feels unstructured and you lose momentum.",
   "Perfectionism stops you before you even start.",
   "You fear judgment from others."
 ];
@@ -29,7 +28,7 @@ export default function PainPointsSection() {
         </h2>
         
         <p 
-          className="text-[32px] text-muted-foreground transition-opacity duration-500 italic"
+          className="text-muted-foreground transition-opacity duration-500 italic text-[35px]"
           data-testid="text-pain-point"
         >
           {painPoints[currentIndex]}
