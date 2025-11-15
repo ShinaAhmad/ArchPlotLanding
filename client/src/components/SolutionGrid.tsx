@@ -1,5 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Sparkles, Lock, TrendingUp, Heart, LineChart, CheckCircle } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 
 const features = [
   {
@@ -35,6 +36,34 @@ const features = [
 ];
 
 export default function SolutionGrid() {
+  const [visibleCards, setVisibleCards] = useState<number[]>([]);
+  const cardRefs = useRef<(HTMLDivElement | null)[]>([]);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const index = Number(entry.target.getAttribute('data-index'));
+            setVisibleCards((prev) => {
+              if (!prev.includes(index)) {
+                return [...prev, index];
+              }
+              return prev;
+            });
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+
+    cardRefs.current.forEach((ref) => {
+      if (ref) observer.observe(ref);
+    });
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <section className="py-24 relative overflow-hidden bg-[#8bada4]">
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
@@ -56,20 +85,30 @@ export default function SolutionGrid() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {features.map((feature, index) => {
             const Icon = feature.icon;
+            const isVisible = visibleCards.includes(index);
             return (
-              <Card 
-                key={index} 
-                className="p-6 hover-elevate text-center bg-[#dbeaed]"
-                data-testid={`card-feature-${index}`}
+              <div
+                key={index}
+                ref={(el) => (cardRefs.current[index] = el)}
+                data-index={index}
+                className={`transition-all duration-700 ${
+                  isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
+                }`}
+                style={{ transitionDelay: `${index * 100}ms` }}
               >
-                <div className="mb-4 flex justify-center">
-                  <div className="w-12 h-12 rounded-md bg-accent/20 flex items-center justify-center">
-                    <Icon className="w-6 h-6 text-accent" />
+                <Card 
+                  className="p-6 hover-elevate text-center bg-[#dbeaed] h-full"
+                  data-testid={`card-feature-${index}`}
+                >
+                  <div className="mb-4 flex justify-center">
+                    <div className="w-12 h-12 rounded-md bg-accent/20 flex items-center justify-center">
+                      <Icon className="w-6 h-6 text-accent" />
+                    </div>
                   </div>
-                </div>
-                <h3 className="text-xl font-semibold mb-2">{feature.title}</h3>
-                <p className="text-muted-foreground">{feature.description}</p>
-              </Card>
+                  <h3 className="text-xl font-semibold mb-2">{feature.title}</h3>
+                  <p className="text-muted-foreground">{feature.description}</p>
+                </Card>
+              </div>
             );
           })}
         </div>
