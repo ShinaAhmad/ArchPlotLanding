@@ -12,7 +12,7 @@ export default function HeroSection() {
           filter: 'saturate(1.4) hue-rotate(-5deg)'
         }}
       />
-      <div className="relative z-10 max-w-4xl mt-[144px] ml-[144px]">
+      <div className="relative z-10 max-w-[717px] mt-[144px] ml-[144px]">
         <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
           Your story is stuck inside you.<br />
           Let's write it out.
