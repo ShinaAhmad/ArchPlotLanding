@@ -46,7 +46,7 @@ export default function PricingSection() {
           {plans.map((plan, index) => (
             <Card 
               key={index} 
-              className={`p-8 ${plan.highlighted ? 'border-primary border-2' : ''}`}
+              className={`p-8 ${plan.highlighted ? 'border-[#2d5b2d] border-2' : ''}`}
               data-testid={`card-plan-${index}`}
             >
               <h3 className="text-2xl font-bold mb-2">{plan.name}</h3>
@@ -66,7 +66,7 @@ export default function PricingSection() {
               </ul>
               
               <Button 
-                className={`w-full ${plan.highlighted ? 'bg-[#2d5b2d] hover:bg-[#2d5b2d]/90 text-white' : ''}`}
+                className={`w-full ${plan.highlighted ? 'bg-[#2d5b2d] border-[#2d5b2d] hover:bg-[#2d5b2d]/90 text-white' : ''}`}
                 variant={plan.highlighted ? "default" : "outline"}
                 data-testid={`button-plan-${index}`}
                 onClick={() => console.log(`${plan.name} plan selected`)}
