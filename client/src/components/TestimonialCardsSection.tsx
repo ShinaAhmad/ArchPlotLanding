@@ -48,7 +48,7 @@ export default function TestimonialCardsSection() {
             <h3 className="text-2xl font-bold mb-3">What a Month with ARCHPLOT Can Do</h3>
             <p className="text-muted-foreground mb-6">We surveyed 500 writers after 30 days</p>
             
-            <div className="space-y-4">
+            <div className="space-y-4 mt-[100px] mb-[100px]">
               {stats.map((stat, index) => (
                 <div key={index} className="flex items-start gap-3" data-testid={`stat-${index}`}>
                   <div className="mt-1">
