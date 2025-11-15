@@ -1,7 +1,7 @@
 import { Card } from "@/components/ui/card";
 import writeInterface from "@assets/generated_images/Write_interface_desktop_mockup_8274e3bd.png";
-import structureInterface from "@assets/generated_images/Structure_interface_desktop_mockup_695c5996.png";
-import healInterface from "@assets/generated_images/Heal_insights_desktop_mockup_fe6e98d3.png";
+import structureInterface from "@assets/generated_images/Structure_interface_desktop_consistent_ea8254de.png";
+import healInterface from "@assets/generated_images/Heal_insights_desktop_consistent_c6870aa7.png";
 
 const steps = [
   {
