@@ -1,4 +1,5 @@
 import { Card } from "@/components/ui/card";
+import { useState, useEffect, useRef } from "react";
 import writeInterface from "@assets/generated_images/Write_interface_photorealistic_workspace_929e59aa.png";
 import structureInterface from "@assets/generated_images/Structure_three-act_green_interface_1291f1bb.png";
 import healInterface from "@assets/generated_images/Heal_insights_photorealistic_workspace_d49a6b2a.png";
@@ -22,6 +23,34 @@ const steps = [
 ];
 
 export default function HowItWorksSection() {
+  const [visibleCards, setVisibleCards] = useState<number[]>([]);
+  const cardRefs = useRef<(HTMLDivElement | null)[]>([]);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const index = Number(entry.target.getAttribute('data-index'));
+            setVisibleCards((prev) => {
+              if (!prev.includes(index)) {
+                return [...prev, index];
+              }
+              return prev;
+            });
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+
+    cardRefs.current.forEach((ref) => {
+      if (ref) observer.observe(ref);
+    });
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <section className="py-24 bg-background">
       <div className="max-w-7xl mx-auto px-6">
@@ -32,21 +61,34 @@ export default function HowItWorksSection() {
         </div>
         
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {steps.map((step, index) => (
-            <Card key={index} className="p-6 bg-[#dbeaed]" data-testid={`card-step-${index}`}>
-              <div className="mb-6 flex justify-center">
-                <div className="w-full max-w-md aspect-video bg-muted rounded-lg overflow-hidden">
-                  <img 
-                    src={step.image} 
-                    alt={step.title}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
+          {steps.map((step, index) => {
+            const isVisible = visibleCards.includes(index);
+            return (
+              <div
+                key={index}
+                ref={(el) => (cardRefs.current[index] = el)}
+                data-index={index}
+                className={`transition-all duration-700 ${
+                  isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
+                }`}
+                style={{ transitionDelay: `${index * 500}ms` }}
+              >
+                <Card className="p-6 bg-[#dbeaed] h-full" data-testid={`card-step-${index}`}>
+                  <div className="mb-6 flex justify-center">
+                    <div className="w-full max-w-md aspect-video bg-muted rounded-lg overflow-hidden">
+                      <img 
+                        src={step.image} 
+                        alt={step.title}
+                        className="w-full h-full object-cover"
+                      />
+                    </div>
+                  </div>
+                  <h3 className="text-2xl font-bold mb-3 text-center">{step.title}</h3>
+                  <p className="text-muted-foreground text-center">{step.description}</p>
+                </Card>
               </div>
-              <h3 className="text-2xl font-bold mb-3 text-center">{step.title}</h3>
-              <p className="text-muted-foreground text-center">{step.description}</p>
-            </Card>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>
