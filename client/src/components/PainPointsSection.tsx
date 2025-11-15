@@ -29,7 +29,7 @@ export default function PainPointsSection() {
         </h2>
         
         <p 
-          className="md:text-2xl text-muted-foreground transition-opacity duration-500 italic text-[32px]"
+          className="text-[32px] text-muted-foreground transition-opacity duration-500 italic"
           data-testid="text-pain-point"
         >
           {painPoints[currentIndex]}
