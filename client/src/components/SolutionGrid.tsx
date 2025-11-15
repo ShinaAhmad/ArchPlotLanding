@@ -53,7 +53,7 @@ export default function SolutionGrid() {
             return (
               <Card 
                 key={index} 
-                className="p-6 hover-elevate text-center"
+                className="p-6 hover-elevate text-center bg-[#dbeaed]"
                 data-testid={`card-feature-${index}`}
               >
                 <div className="mb-4 flex justify-center">
