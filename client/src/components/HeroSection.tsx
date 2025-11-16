@@ -27,7 +27,7 @@ export default function HeroSection() {
           isVisible ? 'opacity-100' : 'opacity-0'
         }`}
       >
-        <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-[1.8] pt-[8px] pb-[8px] mt-[10px] mb-[10px]">
+        <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white pt-[8px] pb-[8px] mt-[10px] mb-[10px]" style={{ lineHeight: '1.5' }}>
           Your story is stuck inside you.<br />
           Let's write it out.
         </h1>
