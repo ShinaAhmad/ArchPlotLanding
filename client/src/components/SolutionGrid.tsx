@@ -101,7 +101,7 @@ export default function SolutionGrid() {
                   data-testid={`card-feature-${index}`}
                 >
                   <div className="mb-4 flex justify-center">
-                    <div className="w-12 h-12 rounded-md bg-accent/20 flex items-center justify-center">
+                    <div className="w-12 h-12 rounded-md flex items-center justify-center bg-[#82bfaf69]">
                       <Icon className="w-6 h-6 text-accent" />
                     </div>
                   </div>
