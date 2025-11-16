@@ -65,11 +65,11 @@ export default function SolutionGrid() {
   }, []);
 
   return (
-    <section className="py-24 relative overflow-hidden bg-[#8bada4]">
+    <section className="py-24 relative overflow-hidden bg-gradient-to-br from-[#8bada4] via-[#75968c] to-[#5f7f76]">
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
         <div 
           className="w-[1200px] h-[1200px] rounded-full"
-          style={{ background: 'radial-gradient(circle, rgba(255,255,255,0.25) 0%, rgba(255,255,255,0.1) 40%, transparent 70%)' }}
+          style={{ background: 'radial-gradient(circle, rgba(255,255,255,0.35) 0%, rgba(255,255,255,0.15) 40%, transparent 70%)' }}
         ></div>
       </div>
       <div className="max-w-7xl mx-auto px-6 relative z-10">
