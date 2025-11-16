@@ -1,0 +1,119 @@
+Replit Agent Prompt: Update ARCHPLOT Landing Page Pricing Section
+
+1. Overall Objective
+
+Your goal is to update the pricing section of the existing ARCHPLOT landing page. You will replace the current two-tier pricing structure with a new three-tier structure (Starter, Creator, Pro) and update the features listed for each tier to reflect their value.
+
+CRITICAL INSTRUCTION: Do NOT change any of the existing background colors, fonts, or general styling of the page that I have already customized. The goal is to modify ONLY the pricing section while ensuring the new design seamlessly matches the existing aesthetic.
+
+2. Locate the Target Section
+
+Find the HTML section that contains the pricing plans. It starts with the headline:
+
+<h2>Start Your Healing Journey Today. For Free.</h2>
+
+You will be replacing the entire grid of pricing cards within this section with the new code provided below.
+
+3. New HTML Structure for the Pricing Section
+
+Replace the current two-card grid with the following three-card grid structure. This code uses Tailwind CSS and is designed to fit perfectly into the existing layout.
+
+HTML
+
+
+<!-- Start of the new pricing grid -->
+<div class="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-3 lg:gap-6">
+
+  <!-- Tier 1: Starter -->
+  <div class="flex flex-col rounded-lg border-2 border-gray-200 p-8">
+    <h3 class="text-2xl font-semibold text-gray-900">Starter</h3>
+    <p class="mt-4 text-gray-600">For curious writers ready to explore the power of their story.</p>
+    <div class="mt-6">
+      <span class="text-5xl font-bold text-gray-900">$0</span>
+      <span class="text-lg font-medium text-gray-500">/ forever</span>
+    </div>
+    <ul class="mt-8 space-y-4 text-gray-700">
+      <li class="flex items-center"><span class="mr-3 text-green-500">✓</span>3 AI-Guided Prompts per Week</li>
+      <li class="flex items-center"><span class="mr-3 text-green-500">✓</span>1 Active Project</li>
+      <li class="flex items-center"><span class="mr-3 text-green-500">✓</span>Basic Screenplay Templates</li>
+      <li class="flex items-center"><span class="mr-3 text-green-500">✓</span>Read-Only Community Access</li>
+    </ul>
+    <a href="#" class="mt-8 block w-full rounded-md bg-gray-200 px-6 py-3 text-center font-medium text-gray-800 hover:bg-gray-300">Start for Free</a>
+  </div>
+
+  <!-- Tier 2: Creator (Most Popular) -->
+  <div class="relative flex flex-col rounded-lg border-2 border-purple-500 p-8 shadow-lg">
+    <div class="absolute top-0 -translate-y-1/2 transform rounded-full bg-purple-500 px-4 py-1 text-sm font-semibold text-white">Most Popular</div>
+    <h3 class="text-2xl font-semibold text-gray-900">Creator</h3>
+    <p class="mt-4 text-gray-600">For committed writers who want to finish their story and heal.</p>
+    <div class="mt-6">
+      <span class="text-5xl font-bold text-gray-900">$12</span>
+      <span class="text-lg font-medium text-gray-500">/ month</span>
+    </div>
+    <ul class="mt-8 space-y-4 text-gray-700">
+      <li class="flex items-center"><span class="mr-3 text-green-500">✓</span>Unlimited AI-Guided Prompts</li>
+      <li class="flex items-center"><span class="mr-3 text-green-500">✓</span>Unlimited Projects</li>
+      <li class="flex items-center"><span class="mr-3 text-green-500">✓</span>Full Community Access</li>
+      <li class="flex items-center"><span class="mr-3 text-green-500">✓</span>Advanced Emotional Insights</li>
+      <li class="flex items-center"><span class="mr-3 text-green-500">✓</span>Character Development Tools</li>
+    </ul>
+    <a href="#" class="mt-8 block w-full rounded-md bg-purple-600 px-6 py-3 text-center font-medium text-white hover:bg-purple-700">Start My 7-Day Free Trial</a>
+  </div>
+
+  <!-- Tier 3: Pro (Coming Soon) -->
+  <div class="relative flex flex-col rounded-lg border-2 border-gray-200 p-8">
+     <div class="absolute top-0 -translate-y-1/2 transform rounded-full bg-gray-800 px-4 py-1 text-sm font-semibold text-white">Coming Soon</div>
+    <h3 class="text-2xl font-semibold text-gray-900">Pro</h3>
+    <p class="mt-4 text-gray-600">For professional writers seeking advanced tools and support.</p>
+    <div class="mt-6">
+      <span class="text-5xl font-bold text-gray-900">$48</span>
+      <span class="text-lg font-medium text-gray-500">/ month</span>
+    </div>
+    <ul class="mt-8 space-y-4 text-gray-700">
+      <li class="flex items-center"><span class="mr-3 text-green-500">✓</span>Everything in Creator, plus:</li>
+      <li class="flex items-center"><span class="mr-3 text-green-500">✓</span>AI Story Generation</li>
+      <li class="flex items-center"><span class="mr-3 text-green-500">✓</span>Advanced Character Arc Analysis</li>
+      <li class="flex items-center"><span class="mr-3 text-green-500">✓</span>Voice-to-Text Dictation</li>
+      <li class="flex items-center"><span class="mr-3 text-green-500">✓</span>Export to Final Draft</li>
+    </ul>
+    <a href="#" class="mt-8 block w-full rounded-md border border-gray-800 bg-transparent px-6 py-3 text-center font-medium text-gray-800 hover:bg-gray-100">Join Waitlist</a>
+  </div>
+
+</div>
+<!-- End of the new pricing grid -->
+
+
+4. Step-by-Step Instructions
+
+1.
+Open the index.html file in your Replit project.
+
+2.
+Find the pricing section identified by the <h2>Start Your Healing Journey Today. For Free.</h2> headline.
+
+3.
+Delete the entire div that currently contains the two pricing cards (Starter and Creator).
+
+4.
+Paste the new HTML code provided above in its place.
+
+5.
+Verify the changes. The page should now display a three-card pricing section. The middle card ("Creator") should have a "Most Popular" badge and a purple border. The right card ("Pro") should have a "Coming Soon" badge and a "Join Waitlist" button.
+
+6.
+Confirm that no other styles have changed. The background colors, fonts, and other sections of the page must remain exactly as they were.
+
+5. Final Review
+
+•
+The new pricing section should be fully responsive, stacking vertically on smaller screens.
+
+•
+The "Creator" tier should be visually highlighted as the recommended option.
+
+•
+The "Pro" tier should be clearly marked as "Coming Soon" with a disabled-style button.
+
+•
+All other parts of the landing page must be untouched.
+
