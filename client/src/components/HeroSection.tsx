@@ -23,9 +23,7 @@ export default function HeroSection() {
         }}
       />
       <div 
-        className={`relative z-10 max-w-[717px] ml-[144px] mt-[180px] mb-[180px] transition-opacity duration-1000 ${
-          isVisible ? 'opacity-100' : 'opacity-0'
-        }`}
+        className="relative z-10 max-w-[717px] ml-[144px] transition-opacity duration-1000 opacity-100 mt-[170px] mb-[170px]"
       >
         <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white pt-[8px] pb-[8px] mt-[10px] mb-[10px]" style={{ lineHeight: '1.35' }}>
           Your story is stuck inside you.<br />
