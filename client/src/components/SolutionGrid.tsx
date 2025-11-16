@@ -106,7 +106,7 @@ export default function SolutionGrid() {
                     </div>
                   </div>
                   <h3 className="text-xl font-semibold mb-2 text-[#ffffff]">{feature.title}</h3>
-                  <p className="text-muted-foreground">{feature.description}</p>
+                  <p className="text-[#ffffff]">{feature.description}</p>
                 </Card>
               </div>
             );
