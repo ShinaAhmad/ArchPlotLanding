@@ -109,7 +109,7 @@ export default function TestimonialCardsSection() {
             }`}
             style={{ transitionDelay: '0ms' }}
           >
-            <Card className="p-8 h-full bg-gradient-to-br from-[#dbeaed] to-[#c5d9dd] relative overflow-visible mt-[0px] mb-[0px] pt-[48px] pb-[48px]">
+            <Card className="p-8 h-full bg-gradient-to-br from-[#dbeaed] to-[#c5d9dd] relative overflow-visible">
               <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full blur-3xl -mr-32 -mt-32"></div>
               <div className="relative z-10">
                 <h3 className="text-2xl font-bold mb-2 text-center">What a Month with ARCHPLOT Can Do</h3>
