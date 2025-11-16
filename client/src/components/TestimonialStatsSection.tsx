@@ -3,7 +3,7 @@ import parkImage from "@assets/generated_images/Writer_at_picnic_table_park_e21a
 export default function TestimonialStatsSection() {
   return (
     <section 
-      className="py-36 relative bg-cover bg-center bg-fixed"
+      className="py-[216px] relative bg-cover bg-center bg-fixed"
       style={{ backgroundImage: `url(${parkImage})` }}
     >
       <div className="max-w-3xl ml-auto text-left pl-[150px] pr-[150px]">
