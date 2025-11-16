@@ -105,7 +105,7 @@ export default function SolutionGrid() {
                       <Icon className="w-6 h-6 text-accent" />
                     </div>
                   </div>
-                  <h3 className="text-xl font-semibold mb-2">{feature.title}</h3>
+                  <h3 className="text-xl font-semibold mb-2 text-[#ffffff]">{feature.title}</h3>
                   <p className="text-muted-foreground">{feature.description}</p>
                 </Card>
               </div>
