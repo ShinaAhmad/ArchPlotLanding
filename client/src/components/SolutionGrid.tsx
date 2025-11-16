@@ -97,16 +97,16 @@ export default function SolutionGrid() {
                 style={{ transitionDelay: `${index * 100}ms` }}
               >
                 <Card 
-                  className="p-6 hover-elevate text-center h-full bg-[#1c7067]"
+                  className="p-6 hover-elevate text-center bg-[#dbeaed] h-full"
                   data-testid={`card-feature-${index}`}
                 >
                   <div className="mb-4 flex justify-center">
-                    <div className="w-12 h-12 rounded-md flex items-center justify-center bg-[#82bfaf69]">
+                    <div className="w-12 h-12 rounded-md bg-accent/20 flex items-center justify-center">
                       <Icon className="w-6 h-6 text-accent" />
                     </div>
                   </div>
-                  <h3 className="text-xl font-semibold mb-2 text-[#ffffff]">{feature.title}</h3>
-                  <p className="text-[#ffffff]">{feature.description}</p>
+                  <h3 className="text-xl font-semibold mb-2">{feature.title}</h3>
+                  <p className="text-muted-foreground">{feature.description}</p>
                 </Card>
               </div>
             );
