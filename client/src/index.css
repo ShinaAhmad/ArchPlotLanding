@@ -43,8 +43,8 @@
   --chart-3: 35 55% 40%;
   --chart-4: 200 50% 38%;
   --chart-5: 320 48% 36%;
-  --font-sans: Inter, sans-serif;
-  --font-serif: Georgia, serif;
+  --font-sans: "Cormorant Garamond", "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, "Times New Roman", serif;
   --font-mono: Menlo, monospace;
   --radius: .5rem;
   --shadow-2xs: 0px 2px 0px 0px hsl(220 13% 13% / 0.00);

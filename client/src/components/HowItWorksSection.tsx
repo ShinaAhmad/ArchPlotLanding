@@ -6,18 +6,18 @@ import healInterface from "@assets/generated_images/Heal_insights_photorealistic
 
 const steps = [
   {
-    title: "Write",
-    description: "Process daily thoughts and emotions with AI-guided expressive writing prompts.",
+    title: "Act I — The Block",
+    description: "Name what's in the way. ARCHPLOT meets you with gentle, AI-guided prompts that help you say what's hard to say — without forcing you to share it with anyone.",
     image: writeInterface
   },
   {
-    title: "Structure",
-    description: "Organize your ideas into a simple, three-act screenplay format.",
+    title: "Act II — The Uncovering",
+    description: "Follow expressive writing sequences that surface buried emotions, old narratives, and stuck beliefs — all inside a screenplay-inspired structure.",
     image: structureInterface
   },
   {
-    title: "Heal",
-    description: "Gain insights from your writing and track your emotional journey over time.",
+    title: "Act III — The Breakthrough",
+    description: "Turn emotional truth into story. Scene by scene, you build pages that feel honest, powerful, and finally possible.",
     image: healInterface
   }
 ];
@@ -55,8 +55,8 @@ export default function HowItWorksSection() {
     <section className="py-24 bg-background">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
-            ARCHPLOT Makes It Possible
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4" style={{ lineHeight: '1.4' }}>
+            Your Journey Back to the Page
           </h2>
         </div>
         

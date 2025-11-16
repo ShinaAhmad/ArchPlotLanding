@@ -7,7 +7,7 @@ export default function TestimonialStatsSection() {
       style={{ backgroundImage: `url(${parkImage})` }}
     >
       <div className="max-w-3xl ml-auto text-left pl-[150px] pr-[150px]">
-        <h2 className="md:text-4xl font-bold mb-6 text-white text-[48px]">
+        <h2 className="md:text-4xl font-bold mb-6 text-white text-[48px]" style={{ lineHeight: '1.4' }}>
           Find Your Voice.
         </h2>
         <blockquote className="text-lg md:text-xl mb-6 leading-relaxed text-white/90">

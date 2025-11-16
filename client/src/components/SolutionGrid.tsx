@@ -4,34 +4,34 @@ import { useEffect, useRef, useState } from "react";
 
 const features = [
   {
+    icon: Heart,
+    title: "AI-Guided Expressive Writing",
+    description: "AI-guided expressive writing prompts that respond to your emotional state."
+  },
+  {
+    icon: CheckCircle,
+    title: "Screenplay Structure",
+    description: "Screenplay-inspired structure (acts, scenes, character arcs) that gives your story a safe container."
+  },
+  {
     icon: Sparkles,
-    title: "Find Your Narrative Thread",
-    description: "ARCHPLOT helps you see how your life experiences form a cohesive story."
+    title: "Gentle AI Coach",
+    description: "A gentle AI coach to help you continue when you get stuck — never judging, always curious."
+  },
+  {
+    icon: LineChart,
+    title: "Emotional Awareness",
+    description: "Emotional awareness built-in, so you can see how your writing shifts over time."
   },
   {
     icon: Lock,
-    title: "A Safe, Private Space",
+    title: "Safe & Private",
     description: "Your writing is encrypted and private by default. Share only when you're ready."
   },
   {
     icon: TrendingUp,
-    title: "Build Creative Confidence",
-    description: "Overcome blocks and develop a consistent writing practice."
-  },
-  {
-    icon: Heart,
-    title: "Write Without Judgment",
-    description: "Our AI guides you with encouragement, not criticism."
-  },
-  {
-    icon: LineChart,
-    title: "Uncover Emotional Insights",
-    description: "Receive in-depth reports on the emotional arcs of your stories."
-  },
-  {
-    icon: CheckCircle,
-    title: "Finish Your Screenplay",
-    description: "Use our structured framework to go from idea to finished draft."
+    title: "Real Momentum",
+    description: "Turn emotional truth into compelling narrative and build pages that actually mean something."
   }
 ];
 
@@ -74,11 +74,11 @@ export default function SolutionGrid() {
       </div>
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 text-white">
-            A New Way to Write
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 text-white" style={{ lineHeight: '1.4' }}>
+            Part Writing Tool. Part Healing Tool.
           </h2>
           <p className="text-lg md:text-xl max-w-3xl mx-auto text-[#fafbfc]">
-            ARCHPLOT combines AI-powered writing tools, therapeutic frameworks, and a supportive community in one platform.
+            ARCHPLOT combines expressive writing therapy with screenplay structure, so you're not just getting words on the page — you're rewiring the story you believe about yourself.
           </p>
         </div>
         

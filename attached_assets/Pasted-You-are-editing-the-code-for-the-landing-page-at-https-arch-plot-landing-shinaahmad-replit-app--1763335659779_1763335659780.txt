@@ -1,0 +1,241 @@
+You are editing the code for the landing page at:
+https://arch-plot-landing-shinaahmad.replit.app/
+
+OVERALL GOAL
+- Strengthen the emotional impact of this landing page for a B2C audience: “Blocked Creatives” (writers who feel emotionally blocked, ashamed, or stuck).
+- Make the copy more empathic, cinematic, and therapeutic, without disrupting the existing layout, colors, or core design system.
+- Introduce a consistent romantic, stylized serif typeface (reminiscent of typewriter/book typography) across the page, while preserving the overall spacing and visual hierarchy as much as possible.
+
+CONSTRAINTS (VERY IMPORTANT)
+- Do NOT significantly change the layout, component structure, or major spacing.
+- Do NOT change the color palette, background images, or any illustrations.
+- Do NOT remove sections unless absolutely necessary.
+- You may adjust font sizes, line-heights, and letter-spacing only slightly to ensure readability with the new serif fonts.
+- Preserve responsiveness and mobile styles.
+
+TYPOGRAPHY UPDATE (GLOBAL)
+1. Introduce a romantic, soft serif font to be used throughout the landing page, reminiscent of literary/typewriter aesthetics. Suggested options:
+   - Primary choice: "Cormorant Garamond" or "Playfair Display"
+   - Fallback stack: "Cormorant Garamond", "Playfair Display", "Georgia", "Times New Roman", serif
+
+2. Implementation details:
+   - Load the chosen font from Google Fonts in the HTML `<head>` or appropriate React/Vite entry file. Example:
+
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+   - Update the global `body` font-family in the main CSS (or Tailwind config / styled-components / theme, depending on how this project is set up) to use the serif stack:
+
+     body {
+       font-family: "Cormorant Garamond", "Playfair Display", "Georgia", "Times New Roman", serif;
+     }
+
+   - If there is a separate heading font defined, you may keep headings with a slightly bolder weight of the same serif family (e.g., 600 or 700) to differentiate hierarchy, but keep the same color scheme and approximate sizes.
+
+   - Verify that buttons, nav, and smaller UI elements remain readable with the new font. If small text looks too ornate, you may keep very small UI-only text (e.g., nav links, footer fine-print) in a simple sans-serif stack similar in weight to the current, but the general feel of the page should lean serif and romantic.
+
+COPY & CONTENT CHANGES
+The goal is to:
+- Speak directly to the “Blocked Creative”
+- Name their emotional reality
+- Emphasize that ARCHPLOT is BOTH a writing tool AND a healing tool
+- Reassure them that this is a safe, non-judgmental space to return to writing
+
+Please implement the following copy changes. Where exact existing text differs, locate the closest equivalent by semantic meaning (e.g., hero title, subtitle, CTA, section headings) and replace.
+
+---
+
+1) HERO SECTION (ABOVE THE FOLD)
+
+Find the main hero section at the top (the primary H1, its subtitle, and the main call-to-action button). Update the copy along these lines:
+
+- Add a small eyebrow/micro-headline above the H1 (if there isn’t one already). Something like:
+
+  Eyebrow (small text above H1):
+  “For the writer who can’t make themself sit at the desk anymore.”
+
+- Replace the existing main H1 with:
+
+  H1:
+  “You’re not blocked because you can’t write.
+   You’re blocked because you’ve been carrying something alone.”
+
+  (If needed for layout, this can be one or two lines. Preserve the general line breaks and responsiveness.)
+
+- Update the subheading/hero paragraph to something like:
+
+  Subheading:
+  “ARCHPLOT is an AI-guided expressive writing space that helps you process what’s weighing on you — and turn your story into a screenplay. A therapeutic creative tool for writers who feel stuck, overwhelmed, or scared to even open the document.”
+
+- Update the primary CTA button text to be more emotionally resonant, such as:
+
+  Primary CTA:
+  “Begin Your Return to Writing”
+
+- If there is a secondary CTA (like “Learn More” or scroll anchor), you may set it to:
+
+  Secondary CTA:
+  “See How It Works”
+
+Keep the button styling exactly the same (colors, border-radius, hover behavior). Only change the text.
+
+---
+
+2) “BEFORE / AFTER” TRANSFORMATION SECTION
+
+Identify a section early on where you describe benefits, problems, or value props. If you don’t see a direct “Before/After” structure, create a short one using existing layout (e.g., two columns or stacked cards) and plug in the following copy:
+
+- Section heading:
+  “From Avoidance and Shame… to Clarity and Momentum”
+
+- Short intro paragraph:
+  “Writer’s block isn’t laziness. It’s your nervous system trying to protect you. ARCHPLOT gives you a gentle way back to the page — one prompt, one scene, one emotional truth at a time.”
+
+- Left column / “Before” side:
+  Title: “Before ARCHPLOT”
+  Bullet points or short phrases like:
+  - Avoiding your desk and your draft
+  - Shame every time you think about “that project”
+  - Overwhelm when you see a blank page
+  - Old hurts and stress hijacking your focus
+
+- Right column / “After” side:
+  Title: “With ARCHPLOT”
+  Bullet points or short phrases like:
+  - Guided questions that unlock what’s underneath the block
+  - A safe container to write the hard stuff
+  - Structure that turns life experience into story beats
+  - Real momentum on pages that actually mean something
+
+Use existing styles for headings, columns, and bullets. Only adjust text content.
+
+---
+
+3) EMPHASIZE THE HYBRID: WRITING TOOL + HEALING TOOL
+
+Locate the section(s) where you explain what ARCHPLOT is or list features. In that area, add a short positioning block that clearly states the hybrid nature of the product.
+
+For example, you can add a small sub-section with:
+
+- Heading:
+  “Part Writing Tool. Part Healing Tool.”
+
+- Supporting sentence:
+  “ARCHPLOT combines expressive writing therapy with screenplay structure, so you’re not just getting words on the page — you’re rewiring the story you believe about yourself.”
+
+If there is a “features grid” (cards, icons, etc.), reuse those styles and insert the following bullets as feature descriptions or supporting items:
+
+- “AI-guided expressive writing prompts that respond to your emotional state.”
+- “Screenplay-inspired structure (acts, scenes, character arcs) that gives your story a safe container.”
+- “A gentle AI coach to help you continue when you get stuck — never judging, always curious.”
+- “Emotional awareness built-in, so you can see how your writing shifts over time.”
+
+Again, keep the iconography and layout; only change copy.
+
+---
+
+4) SAFETY & EMOTIONAL SPACE SECTION
+
+Add or refine a section that reassures the user this is a safe, non-judgmental space. This could be a standalone block or integrated into an existing section about the writing experience.
+
+Suggested content:
+
+- Heading:
+  “A Safe Space for the Things You’ve Been Avoiding”
+
+- Paragraph:
+  “ARCHPLOT is designed for the drafts you’re scared to write. The ones tangled up with grief, shame, or old stories that won’t let go. Here, you get structure, prompts, and support — never judgment.”
+
+If there is room, add a short line like:
+  “You don’t have to be ‘fine’ to start writing here.”
+
+Use existing typography and spacing patterns.
+
+---
+
+5) SIMPLE 3-ACT JOURNEY VISUAL (USER JOURNEY, NOT JUST SCRIPT)
+
+If there is a section that explains the process or user journey (e.g., “How it works”), introduce a simple 3-step “Act” structure, visually aligned with your existing cards/steps.
+
+You do NOT need to change the visual design drastically — just update the text for each step:
+
+- Section heading:
+  “Your Journey Back to the Page”
+
+- Act I card:
+  Title: “Act I — The Block”
+  Body: “Name what’s in the way. ARCHPLOT meets you with gentle, AI-guided prompts that help you say what’s hard to say — without forcing you to share it with anyone.”
+
+- Act II card:
+  Title: “Act II — The Uncovering”
+  Body: “Follow expressive writing sequences that surface buried emotions, old narratives, and stuck beliefs — all inside a screenplay-inspired structure.”
+
+- Act III card:
+  Title: “Act III — The Breakthrough”
+  Body: “Turn emotional truth into story. Scene by scene, you build pages that feel honest, powerful, and finally possible.”
+
+Use the existing “3-step” or “how it works” layout if present; if not, adapt any existing three-column/card layout.
+
+---
+
+6) FOUNDER STORY (SHORT, EMOTIONAL, NEAR THE BOTTOM)
+
+Add a short “Founder’s Note” section near the bottom of the page, before the final CTA or near the footer. The style can be a simple text block with a heading and 1–2 short paragraphs.
+
+Example content (please insert this with only minimal edits for grammar or length if necessary):
+
+- Heading:
+  “Why I Built ARCHPLOT”
+
+- Body paragraph(s):
+  “Years ago, I moved countries to finish a script I believed would change everything. My husband and I went into debt so I could write full-time. But halfway through, I froze. Every time I sat at my desk, it felt too painful to keep going. Eventually, I stopped sitting down at all — and the fallout was devastating.”
+
+  “I later discovered I wasn’t blocked because I couldn’t write. I was blocked because I had been carrying too much alone — years of unprocessed trauma and pressure. With nothing but a pen and paper, expressive writing and narrative reframing helped me heal from Complex PTSD and reclaim my voice. ARCHPLOT exists so other writers don’t have to hit that same wall alone.”
+
+Ensure this section visually harmonizes with the rest of the design (same margins, colors, etc.) and uses the new serif typeface.
+
+---
+
+7) FINAL CTA SECTION (BOTTOM OF PAGE)
+
+At the bottom of the page, strengthen the final CTA copy to echo the emotional promise.
+
+- Heading:
+  “This Isn’t Just About Finishing a Script”
+
+- Subheading:
+  “It’s about reclaiming the part of you that still wants to write — and giving it a safe place to begin again.”
+
+- CTA button text:
+  “Start Your Return to Writing”
+
+Again, keep button styling exactly as it is now. Only change the text.
+
+---
+
+8) GENERAL CLEANUP & TONE ALIGNMENT
+
+- Read through all existing sections and lightly adjust any copy that feels:
+  - overly technical,
+  - generic (“productivity,” “optimize,” etc.),
+  - or disconnected from the emotional reality of a blocked creative.
+
+- Wherever possible, choose language that:
+  - Names feelings: shame, avoidance, overwhelm, fear, relief, momentum.
+  - Reinforces safety: gentle, non-judgmental, safe container, space to explore.
+  - Connects writing to healing: “heal through storytelling,” “rewrite the story you tell about yourself,” “expressive writing as emotional processing.”
+
+- Keep sentences relatively short and cinematic. It should feel like a film trailer voiceover in text form: evocative, not wordy.
+
+---
+
+TECHNICAL NOTES
+- After making changes, test the page at common breakpoints (mobile, tablet, desktop) to ensure:
+  - No overlapping text.
+  - Buttons remain visible and tappable.
+  - Serif font remains readable at all sizes.
+
+- Do not introduce new libraries or frameworks unless absolutely necessary. Prefer editing existing HTML/CSS/JS/React code.
+
+Goal: The page should *feel* softer, more romantic, and more emotionally attuned to blocked creatives — without losing the clean, modern structure and color design already in place.

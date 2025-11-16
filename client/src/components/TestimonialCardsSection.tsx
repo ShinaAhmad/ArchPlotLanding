@@ -92,7 +92,7 @@ export default function TestimonialCardsSection() {
     <section className="py-24 bg-background">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4" style={{ lineHeight: '1.4' }}>
             Real Stories, Real Transformation
           </h2>
           <p className="text-lg text-muted-foreground">

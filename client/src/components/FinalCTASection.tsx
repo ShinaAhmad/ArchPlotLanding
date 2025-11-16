@@ -9,19 +9,19 @@ export default function FinalCTASection() {
     >
       <div className="max-w-4xl mx-auto px-6 text-center relative z-10">
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 text-white pl-[150px] pr-[150px]" style={{ lineHeight: '1.4' }}>
-          Your story is waiting. Don't let it stay untold.
+          This Isn't Just About Finishing a Script
         </h2>
         
         <p className="text-lg md:text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-          Join thousands of writers who are finding their voice, healing their past, and creating work that matters.
+          It's about reclaiming the part of you that still wants to write — and giving it a safe place to begin again.
         </p>
         
         <Button 
           className="px-6 py-3 mb-8 text-[14px] text-white bg-[#3D6B3D] border border-[#3D6B3D] hover:bg-[#2D5B2D] hover:border-[#2D5B2D]"
           data-testid="button-final-cta"
-          onClick={() => console.log('Start Writing for Free Today clicked')}
+          onClick={() => console.log('Start Your Return to Writing clicked')}
         >
-          Start Writing for Free Today
+          Start Your Return to Writing
         </Button>
       </div>
     </section>

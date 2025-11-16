@@ -25,19 +25,26 @@ export default function HeroSection() {
       <div 
         className={`relative z-10 max-w-[789px] transition-opacity duration-1000 ${isVisible ? 'opacity-100' : 'opacity-0'} bg-[#00000057] pl-[40px] pr-[40px] pt-[30px] pb-[30px] mt-[85px] mb-[85px] ml-[70px] mr-[70px] rounded-xl`}
       >
+        <p 
+          className={`text-sm md:text-base text-white/90 mb-3 uppercase tracking-wider font-medium transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+          style={{ transitionDelay: '300ms' }}
+        >
+          For the writer who can't make themself sit at the desk anymore.
+        </p>
+        
         <h1 
           className={`text-3xl md:text-4xl lg:text-5xl font-bold text-white pt-[8px] pb-[8px] mt-[10px] mb-[10px] transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
-          style={{ lineHeight: '1.35', transitionDelay: '500ms' }}
+          style={{ lineHeight: '1.4', transitionDelay: '500ms' }}
         >
-          Your story is stuck inside you.<br />
-          Let's write it out.
+          You're not blocked because you can't write.<br />
+          You're blocked because you've been carrying something alone.
         </h1>
         
         <p 
           className={`md:text-xl mb-8 max-w-3xl text-[18px] pt-[15px] pb-[15px] bg-[#00000000] text-[#ffffff] font-normal transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
           style={{ transitionDelay: '1000ms' }}
         >
-          ARCHPLOT is the AI-powered writing partner that combines the therapeutic power of expressive writing with the creative structure of screenwriting. Write, heal, and finally finish the story only you can tell.
+          ARCHPLOT is an AI-guided expressive writing space that helps you process what's weighing on you — and turn your story into a screenplay. A therapeutic creative tool for writers who feel stuck, overwhelmed, or scared to even open the document.
         </p>
         
         <Button 
@@ -46,7 +53,7 @@ export default function HeroSection() {
           data-testid="button-hero-cta"
           onClick={() => console.log('Start Writing clicked')}
         >
-          Start Writing for Free
+          Begin Your Return to Writing
         </Button>
         
         <div 
