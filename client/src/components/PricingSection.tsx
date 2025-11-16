@@ -82,7 +82,7 @@ export default function PricingSection() {
                 }`}
                 data-testid={`card-plan-${index}`}
               >
-                <h3 className="text-xl font-semibold text-gray-900">{plan.name}</h3>
+                <h3 className="font-semibold text-gray-900 text-[25px]">{plan.name}</h3>
                 
                 <div className="mt-4">
                   <span className="text-4xl font-bold text-gray-900">{plan.price}</span>
