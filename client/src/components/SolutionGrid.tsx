@@ -97,7 +97,7 @@ export default function SolutionGrid() {
                 style={{ transitionDelay: `${index * 100}ms` }}
               >
                 <Card 
-                  className="p-6 hover-elevate text-center bg-[#dbeaed] h-full"
+                  className="p-6 hover-elevate text-center h-full bg-[#1c7067]"
                   data-testid={`card-feature-${index}`}
                 >
                   <div className="mb-4 flex justify-center">
