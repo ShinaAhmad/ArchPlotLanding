@@ -102,7 +102,7 @@ export default function PricingSection() {
                 <Button 
                   className={`w-full mt-8 ${
                     plan.highlighted 
-                      ? 'bg-purple-600 border-purple-600 hover:bg-[#1e90ff] hover:border-[#1e90ff] text-white font-bold' 
+                      ? 'bg-purple-600 border-purple-600 hover:bg-[#5b21b6] hover:border-[#5b21b6] text-white font-bold' 
                       : plan.comingSoon 
                         ? 'bg-transparent border border-gray-800 text-gray-800 hover:bg-gray-100 font-bold'
                         : 'bg-gray-200 text-gray-800 hover:bg-gray-300 font-bold'
