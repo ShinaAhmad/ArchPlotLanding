@@ -64,43 +64,42 @@ export default function PricingSection() {
           </h2>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-10 max-w-6xl mx-auto">
           {plans.map((plan, index) => (
             <div key={index} className="relative">
               {plan.badge && (
-                <div className={`absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full px-4 py-1 text-sm font-semibold text-white z-20 ${
+                <div className={`absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full px-3 py-1 text-xs font-semibold text-white z-20 ${
                   plan.highlighted ? 'bg-purple-500' : 'bg-gray-800'
                 }`}>
                   {plan.badge}
                 </div>
               )}
               <Card 
-                className={`p-8 h-full flex flex-col transition-transform duration-300 ${
+                className={`p-6 h-full flex flex-col transition-transform duration-300 ${
                   plan.highlighted 
                     ? 'border-purple-500 border-2 shadow-lg hover:scale-105' 
                     : 'border-gray-200 border-2'
                 }`}
                 data-testid={`card-plan-${index}`}
               >
-                <h3 className="text-2xl font-semibold text-gray-900">{plan.name}</h3>
-                <p className="mt-4 text-gray-600">{plan.description}</p>
+                <h3 className="text-xl font-semibold text-gray-900">{plan.name}</h3>
                 
-                <div className="mt-6">
-                  <span className="text-5xl font-bold text-gray-900">{plan.price}</span>
-                  {plan.period && <span className="text-lg font-medium text-gray-500">{plan.period}</span>}
+                <div className="mt-4">
+                  <span className="text-4xl font-bold text-gray-900">{plan.price}</span>
+                  {plan.period && <span className="text-sm font-medium text-gray-500">{plan.period}</span>}
                 </div>
                 
-                <ul className="mt-8 space-y-4 text-gray-700 flex-grow">
+                <ul className="mt-6 space-y-2.5 text-sm text-gray-700 flex-grow">
                   {plan.features.map((feature, fIndex) => (
                     <li key={fIndex} className="flex items-start gap-2">
-                      <Check className="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" />
+                      <Check className="w-4 h-4 text-green-500 flex-shrink-0 mt-0.5" />
                       <span>{feature}</span>
                     </li>
                   ))}
                 </ul>
                 
                 <Button 
-                  className={`w-full mt-8 ${
+                  className={`w-full mt-6 ${
                     plan.highlighted 
                       ? 'bg-purple-600 border-purple-600 hover:bg-[#5b21b6] hover:border-[#5b21b6] text-white font-bold' 
                       : plan.comingSoon 
