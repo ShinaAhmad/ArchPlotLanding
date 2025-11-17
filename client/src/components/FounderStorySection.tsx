@@ -29,7 +29,7 @@ export default function FounderStorySection() {
     <section ref={sectionRef} className="py-24 bg-[#76978d52]">
       <div className="max-w-4xl mx-auto px-6">
         <Card 
-          className="shadcn-card rounded-xl border-card-border text-card-foreground shadow-sm p-12 border-2 transition-all duration-1000 opacity-100 translate-y-0 bg-[#76978d52]"
+          className="shadcn-card rounded-xl border-card-border text-card-foreground shadow-sm p-12 border-2 transition-all duration-1000 opacity-100 translate-y-0 bg-[#ffffff]"
         >
           <div className="flex justify-center mb-6">
             <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center">
