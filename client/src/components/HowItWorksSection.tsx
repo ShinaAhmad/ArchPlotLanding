@@ -73,7 +73,7 @@ export default function HowItWorksSection() {
                 }`}
                 style={{ transitionDelay: `${index * 500}ms` }}
               >
-                <Card className="p-6 bg-[#dbeaed] h-full" data-testid={`card-step-${index}`}>
+                <Card className="p-6 bg-[#76978d52] h-full" data-testid={`card-step-${index}`}>
                   <div className="mb-6 flex justify-center">
                     <div className="w-full max-w-md aspect-video bg-muted rounded-lg overflow-hidden">
                       <img 
