@@ -1,7 +1,7 @@
 import { Card } from "@/components/ui/card";
 import { Shield } from "lucide-react";
 import { useState, useEffect, useRef } from "react";
-import journalImage from "@assets/generated_images/Journal_desk_warm_light_therapeutic_44ad957c.png";
+import journalImage from "@assets/generated_images/Journal_with_single_pen_warm_light_a97ed6c9.png";
 
 export default function SafetySection() {
   const [isVisible, setIsVisible] = useState(false);
