@@ -34,7 +34,7 @@ export default function HeroSection() {
         className={`relative z-10 w-full md:max-w-[789px] transition-opacity duration-1000 ${isVisible ? 'opacity-100' : 'opacity-0'} bg-[#00000057] px-6 md:pl-[40px] md:pr-[40px] py-8 md:pt-[30px] md:pb-[30px] mt-8 md:mt-[85px] mb-8 md:mb-[85px] mx-4 md:ml-[70px] md:mr-[70px] rounded-xl`}
       >
         <h1 
-          className="font-bold text-white pt-[8px] pb-[8px] mt-[10px] mb-[10px] transition-all duration-1000 opacity-100 translate-y-0 text-[42px]"
+          className="font-bold text-white pt-[8px] pb-[8px] mt-[10px] mb-[10px] transition-all duration-1000 opacity-100 translate-y-0 text-[50px]"
           style={{ lineHeight: '1.4', transitionDelay: '500ms' }}
         >
           Your story is stuck inside you. Let's write it out.
