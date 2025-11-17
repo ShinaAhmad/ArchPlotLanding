@@ -1,7 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Shield } from "lucide-react";
 import { useState, useEffect, useRef } from "react";
-import journalImage from "@assets/generated_images/Journal_with_single_pen_warm_light_a97ed6c9.png";
 
 export default function SafetySection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -33,18 +32,6 @@ export default function SafetySection() {
           isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
         }`}>
           
-          {/* Featured Image */}
-          <div className="mb-12 md:mb-16">
-            <div className="relative rounded-lg overflow-hidden shadow-2xl max-w-3xl mx-auto">
-              <img 
-                src={journalImage} 
-                alt="Open journal with warm afternoon light - a safe space for therapeutic writing"
-                className="w-full h-auto object-cover"
-                data-testid="img-safety-journal"
-              />
-            </div>
-          </div>
-
           {/* Content Card */}
           <Card className="bg-card p-8 md:p-12 max-w-3xl mx-auto">
             <div className="flex justify-center mb-8">
