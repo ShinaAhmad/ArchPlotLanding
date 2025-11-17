@@ -41,7 +41,7 @@ export default function HeroSection() {
         </p>
         
         <h1 
-          className="md:text-4xl lg:text-5xl font-bold text-white pt-[8px] pb-[8px] mt-[10px] mb-[10px] transition-all duration-1000 opacity-100 translate-y-0 text-[42px]"
+          className="text-[42px] font-bold text-white pt-[8px] pb-[8px] mt-[10px] mb-[10px] transition-all duration-1000 opacity-100 translate-y-0"
           style={{ lineHeight: '1.4', transitionDelay: '500ms' }}
         >
           You're not blocked because you can't write.<br className="hidden sm:block" />
