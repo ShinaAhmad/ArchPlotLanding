@@ -1,7 +1,7 @@
 import { Card } from "@/components/ui/card";
 import { useState, useEffect, useRef } from "react";
 import writeInterface from "@assets/ChatGPT Image Nov 16, 2025, 04_41_59 PM_1763340696200.png";
-import structureInterface from "@assets/generated_images/Structure_three-act_green_interface_1291f1bb.png";
+import structureInterface from "@assets/generated_images/Laptop_with_therapeutic_interface_and_journal_aa6b4db3.png";
 import healInterface from "@assets/generated_images/Heal_insights_photorealistic_workspace_d49a6b2a.png";
 
 const steps = [
