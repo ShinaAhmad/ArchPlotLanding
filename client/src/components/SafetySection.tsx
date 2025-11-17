@@ -27,54 +27,48 @@ export default function SafetySection() {
   }, []);
 
   return (
-    <section ref={sectionRef} className="py-24 md:py-32 bg-gradient-to-br from-[#8bada4] via-[#75968c] to-[#5f7f76] relative overflow-hidden">
-      <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-        <div 
-          className="w-[1200px] h-[1200px] rounded-full"
-          style={{ background: 'radial-gradient(circle, rgba(255,255,255,0.35) 0%, rgba(255,255,255,0.15) 40%, transparent 70%)' }}
-        ></div>
-      </div>
-      
-      <div className="max-w-7xl mx-auto px-6 relative z-10">
-        <div className={`grid grid-cols-1 md:grid-cols-2 gap-0 md:gap-12 items-center transition-all duration-1000 ${
+    <section ref={sectionRef} className="py-24 md:py-32 bg-[#76978d52] relative overflow-hidden">
+      <div className="max-w-5xl mx-auto px-6 relative z-10">
+        <div className={`transition-all duration-1000 ${
           isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
         }`}>
-          {/* Image Column - Left on Desktop */}
-          <div className="mb-8 md:mb-0">
-            <div className="relative rounded-lg overflow-hidden shadow-xl">
+          
+          {/* Featured Image */}
+          <div className="mb-12 md:mb-16">
+            <div className="relative rounded-lg overflow-hidden shadow-2xl max-w-3xl mx-auto">
               <img 
                 src={journalImage} 
                 alt="Open journal with warm afternoon light - a safe space for therapeutic writing"
-                className="w-full h-full object-cover"
+                className="w-full h-auto object-cover"
                 data-testid="img-safety-journal"
               />
-              <div className="absolute inset-0 bg-gradient-to-r from-transparent to-black/10"></div>
             </div>
           </div>
-          
-          {/* Text Column - Right on Desktop */}
-          <div className="flex flex-col justify-center py-12 md:py-24">
-            <div className="flex mb-6">
-              <div className="w-16 h-16 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center">
-                <Shield className="w-8 h-8 text-white" />
+
+          {/* Content Card */}
+          <Card className="bg-card p-8 md:p-12 max-w-3xl mx-auto">
+            <div className="flex justify-center mb-8">
+              <div className="w-16 h-16 rounded-full bg-[#76978d52] flex items-center justify-center">
+                <Shield className="w-8 h-8 text-foreground" />
               </div>
             </div>
             
             <h2 
-              className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 text-white"
+              className="text-3xl md:text-4xl lg:text-5xl font-bold mb-8 text-center"
               style={{ lineHeight: '1.4' }}
+              data-testid="heading-safety"
             >
               A Safe Space for the Things You've Been Avoiding
             </h2>
             
-            <p className="text-lg md:text-xl text-white/90 mb-6 leading-relaxed">
+            <p className="text-lg md:text-xl text-muted-foreground mb-6 leading-relaxed text-center">
               ARCHPLOT is designed for the drafts you're scared to write. The ones tangled up with grief, shame, or old stories that won't let go. Here, you get structure, prompts, and support — never judgment.
             </p>
             
-            <p className="text-lg md:text-xl italic text-white font-medium">
+            <p className="text-lg md:text-xl italic text-foreground font-medium text-center">
               You don't have to be 'fine' to start writing here.
             </p>
-          </div>
+          </Card>
         </div>
       </div>
     </section>
