@@ -1,0 +1,72 @@
+You are editing the code for the landing page at:
+https://arch-plot-landing-shinaahmad.replit.app/
+
+OBJECTIVES:
+- Improve readability (especially body copy and subheadings).
+- Enhance visual layout for Section 4 (the “safe space” or emotional space section).
+- Ensure Section 5’s Act cards display the three new high-resolution images (Act I, II, III) you’ve generated.
+- Maintain current colours, branding, structure, responsive behaviour and mobile layout.
+- Make typography more accessible while retaining your romantic serif feel.
+
+CONSTRAINTS:
+- Do NOT change or replace the colour palette, major layout containers, nav header, footer or brand identity elements.
+- Keep the existing grid / flex containers in place; only tweak spacing, sizing, alignment.
+- Load any new fonts via Google Fonts if needed, but ensure existing fallback stack remains.
+- Ensure all changes remain responsive (desktop > tablet > mobile) and no content overflow or cut‐off occurs.
+
+TYPOGRAPHY ADJUSTMENTS:
+1. Ensure `body` text is at least 18px (desktop) with line-height around 1.5.
+2. Section sub‐headings should be 26-32px on desktop; adjust downward for smaller viewports.
+3. Ensure that serif font is used globally:  
+   `font-family: "Cormorant Garamond", "Playfair Display", Georgia, Times, serif;`
+4. Increase letter-spacing slightly (e.g., 0.02em) for headings to give elegant “book theme” feel.
+5. For mobile, reduce heading line‐height minimally but keep readability clear.
+6. Ensure buttons and small UI text remain legible and accessible (contrast, size, touch target).
+
+SECTION-BY-SECTION UPDATES:
+
+--- Hero Section:
+- Ensure the hero H1 is prominently spaced (margin-top ~72px), line breaks clear and not too long.
+- Add the eyebrow/micro-headline (if not present) at top of hero:  
+  “For the writer who can’t make themself sit at the desk anymore.”
+- CTA button text: “Begin Your Return to Writing” (or verify if already set).
+- Secondary CTA: “See How It Works”.
+
+--- Section 4 (Emotional Space / Safe Container):
+- Layout change: Use a two-column for desktop: Left side shows a softly tinted background image (e.g., journal/desk light) and Right side shows the text block.
+- On mobile, stack image above text.
+- Text block should be centered vertically within its column; padding top + bottom ~100px.
+- Heading: “A Safe Space for the Things You’ve Been Avoiding”
+- Paragraph:  
+  “ARCHPLOT is designed for the drafts you’re scared to write. The ones tangled up with grief, shame or old stories that won’t let go. Here, you get structure, prompts and support — never judgment.”
+- Add short line below: “You don’t have to be ‘fine’ to start writing here.”
+- Ensure the background image uses low-opacity overlay (e.g., 60% dark) if text is overlaid; or else place image in separate column to avoid readability issues.
+
+--- Section 5 (Three Act Journey Cards):
+- Replace image in each card with the new high-resolution image you generated:
+  - Card 1: Act I — The Block
+  - Card 2: Act II — The Uncovering
+  - Card 3: Act III — The Breakthrough
+- Confirm the image fills card container and preserves aspect ratio without distortion.
+- Ensure each card’s heading and body copy are clearly visible and margins consistent.
+- Verify spacing between cards ~40px on desktop, ~20px on mobile.
+- Maintain visual continuity: slight box-shadow or elevation for cards optional but consistent.
+
+--- Final CTA Section:
+- Heading: “This Isn’t Just About Finishing a Script”
+- Subheading: “It’s about reclaiming the part of you that still wants to write — and giving it a safe place to begin again.”
+- Button text: “Start Your Return to Writing”
+- Ensure spacing above this section ~120px and below ~80px for visual emphasis.
+
+GENERAL STYLING / ACCESSIBILITY:
+- Ensure sufficient contrast between text and background (WCAG AA).
+- Ensure buttons have hover/focus states.
+- Check mobile breakpoints <768px: ensure no text overlaps, padding is enough (top + bottom 60px).
+- Ensure images have `alt` attributes describing the content (e.g., “Act I: The Block – image of laptop on wooden desk with emotional writing tool”).
+
+TESTING:
+- Once changes are applied, test on mobile (iPhone 13/14) and desktop (1440px width).
+- Check each section for correct alignment, spacing, typography size and legibility.
+- Ensure new images load with appropriate resolution and no layout shifts (CLS minimal).
+
+By following this, the landing page will feel emotionally engaging, readable, and visually aligned with the “writer-healing-story” positioning you are building.  

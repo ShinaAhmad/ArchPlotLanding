@@ -8,17 +8,20 @@ const steps = [
   {
     title: "Act I — The Block",
     description: "Name what's in the way. ARCHPLOT meets you with gentle, AI-guided prompts that help you say what's hard to say — without forcing you to share it with anyone.",
-    image: writeInterface
+    image: writeInterface,
+    alt: "Act I: The Block - Emotional safety check-in interface on laptop screen showing anxiety level tracker with warm supportive prompts"
   },
   {
     title: "Act II — The Uncovering",
     description: "Follow expressive writing sequences that surface buried emotions, old narratives, and stuck beliefs — all inside a screenplay-inspired structure.",
-    image: structureInterface
+    image: structureInterface,
+    alt: "Act II: The Uncovering - Therapeutic writing studio with laptop displaying ARCHPLOT interface, journal and plants in warm afternoon light"
   },
   {
     title: "Act III — The Breakthrough",
     description: "Turn emotional truth into story. Scene by scene, you build pages that feel honest, powerful, and finally possible.",
-    image: healInterface
+    image: healInterface,
+    alt: "Act III: The Breakthrough - Laptop with screenplay editor by the ocean, symbolizing creative breakthrough and freedom"
   }
 ];
 
@@ -52,7 +55,7 @@ export default function HowItWorksSection() {
   }, []);
 
   return (
-    <section className="py-24 bg-background">
+    <section className="py-24 md:py-32 bg-background">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4" style={{ lineHeight: '1.4' }}>
@@ -60,7 +63,7 @@ export default function HowItWorksSection() {
           </h2>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10">
           {steps.map((step, index) => {
             const isVisible = visibleCards.includes(index);
             return (
@@ -78,7 +81,7 @@ export default function HowItWorksSection() {
                     <div className="w-full max-w-md aspect-video bg-muted rounded-lg overflow-hidden">
                       <img 
                         src={step.image} 
-                        alt={step.title}
+                        alt={step.alt}
                         className="w-full h-full object-cover"
                       />
                     </div>
